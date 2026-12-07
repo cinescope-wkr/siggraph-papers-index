@@ -1,0 +1,610 @@
+{
+ "papers_1007": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "HumanFlow: Controllable Human Image Generation via Flow Matching",
+  "urls": []
+ },
+ "papers_101": {
+  "arxiv": "2605.02224",
+  "checked": "2026-12-07",
+  "code": "https://github.com/sssomeone/manifold-knn",
+  "project": null,
+  "title": "Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds",
+  "urls": [
+   "https://github.com/sssomeone/manifold-knn"
+  ]
+ },
+ "papers_103": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Gaussian Point Splatting",
+  "urls": []
+ },
+ "papers_1049": {
+  "arxiv": "2605.13293",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Img2CADSeq: Image-to-CAD Generation via Sequence-Based Diffusion",
+  "urls": []
+ },
+ "papers_1056": {
+  "arxiv": "2605.10922",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://ldyang694.github.io/projects/pixal3d/",
+  "title": "Pixal3D: Pixel-Aligned 3D Generation from Images",
+  "urls": [
+   "https://ldyang694.github.io/projects/pixal3d/"
+  ]
+ },
+ "papers_1058": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "AtomSlicer: Constant-Thickness Field-Aligned Non-Planar Slicing and Continuous Toolpaths for FFF",
+  "urls": []
+ },
+ "papers_1060": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SuperSDF:Sparse SDF Super-Resolution for Surface Extraction",
+  "urls": []
+ },
+ "papers_1067": {
+  "arxiv": "2603.30045",
+  "checked": "2026-12-07",
+  "code": "https://github.com/yuhengliu02/OmniRoam",
+  "project": null,
+  "title": "OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation",
+  "urls": [
+   "https://github.com/yuhengliu02/OmniRoam"
+  ]
+ },
+ "papers_1102": {
+  "arxiv": "2605.24390",
+  "checked": "2026-12-07",
+  "code": "https://github.com/Adversarr/NEO",
+  "project": null,
+  "title": "Learning Laplacian Eigenspace with Mass-Aware Neural Operators on Point Clouds",
+  "urls": [
+   "https://github.com/Adversarr/NEO"
+  ]
+ },
+ "papers_1117": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient Multiscale Lanczos Eigenpair Extraction",
+  "urls": []
+ },
+ "papers_1189": {
+  "arxiv": "2601.17733",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Flatten the Complex: Joint B-Rep Generation via Compositional k-Cell Particles",
+  "urls": []
+ },
+ "papers_1194": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Mobile3DGS³: Accelerate Mobile 3DGS Rendering via Gradient-Aware Super-Sampling and Frame Interpolation",
+  "urls": []
+ },
+ "papers_1217": {
+  "arxiv": "2605.31283",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Topologically Consistent Multi-view 3D Head Reconstruction via Coarse-Guided Layered Surface Sampling",
+  "urls": []
+ },
+ "papers_1219": {
+  "arxiv": "2512.18181",
+  "checked": "2026-12-07",
+  "code": "https://github.com/AMAP-ML/MACE-Dance",
+  "project": null,
+  "title": "MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation",
+  "urls": [
+   "https://github.com/AMAP-ML/MACE-Dance"
+  ]
+ },
+ "papers_1260": {
+  "arxiv": "2608.15934",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Differentiable Voxelization of Surface Representations",
+  "urls": []
+ },
+ "papers_1271": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Hybrid Gaussian Wang Tiles for Class-aware Authoring and Rendering",
+  "urls": []
+ },
+ "papers_1324": {
+  "arxiv": "2605.19411",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "BrepForge: Factorized B-rep Synthesis via Wireframe Composition and Boundary-Conditioned Surface Instantiation",
+  "urls": []
+ },
+ "papers_133": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Component Modes Synthesis Method with Multiple Partitions for Large-scale Eigenvalue Problem",
+  "urls": []
+ },
+ "papers_1349": {
+  "arxiv": "2602.03749",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "See-through: Single-image Layer Decomposition for Anime Characters",
+  "urls": []
+ },
+ "papers_1372": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "The PhaseTree: Multiphase Signed Distance Fields",
+  "urls": []
+ },
+ "papers_1388": {
+  "arxiv": "2604.28016",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification",
+  "urls": []
+ },
+ "papers_140": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces",
+  "urls": []
+ },
+ "papers_1417": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Invisible Holographic Window: Full-color 3D Image Reconstruction from Transparent Surface-relief Computer-generated Holograms",
+  "urls": []
+ },
+ "papers_1432": {
+  "arxiv": "2607.16946",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://nzfeng.github.io/research/PointsAsTori",
+  "title": "Points as Tori: Fast Pointwise Signed Distance for Point Clouds",
+  "urls": [
+   "https://nzfeng.github.io/research/PointsAsTori"
+  ]
+ },
+ "papers_1461": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Dual Contouring over Expanded Cubes (DCx) for Zero-Level Set Extraction from Neural Unsigned Distance Functions",
+  "urls": []
+ },
+ "papers_1487": {
+  "arxiv": "2605.19200",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Spatially Accelerated Winding Numbers for Curved Geometry",
+  "urls": []
+ },
+ "papers_1498": {
+  "arxiv": "2605.04509",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "CoherentRaster: Efficient 3D Gaussian Splatting for Light Field Displays",
+  "urls": []
+ },
+ "papers_1573": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Mechanical Cloaking of Halftoned Imagery",
+  "urls": []
+ },
+ "papers_1634": {
+  "arxiv": "2605.06667",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://elkhomar.github.io/actcam/",
+  "title": "ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+  "urls": [
+   "https://elkhomar.github.io/actcam/"
+  ]
+ },
+ "papers_165": {
+  "arxiv": "2607.17093",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Autoregressive B-Rep Shape Generation with Parametric Surfaces",
+  "urls": []
+ },
+ "papers_168": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "gCDT: A Highly Parallel GPU Algorithm for Large-Scale Constrained Delaunay Triangulation",
+  "urls": []
+ },
+ "papers_169": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "GPU-accelerated Certified Hausdorff Distance Between Triangle Meshes",
+  "urls": []
+ },
+ "papers_1711": {
+  "arxiv": "2605.06408",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://research.zenseact.com/publications/paragram",
+  "title": "Scalable GPU Construction of 3D Voronoi and Power Diagrams",
+  "urls": [
+   "https://research.zenseact.com/publications/paragram"
+  ]
+ },
+ "papers_295": {
+  "arxiv": "2606.31579",
+  "checked": "2026-12-07",
+  "code": "https://github.com/AutodeskAILab/DualBrep",
+  "project": null,
+  "title": "DualBrep: A Dual-Field Continuous Representation for B-rep Modelling",
+  "urls": [
+   "https://github.com/AutodeskAILab/DualBrep"
+  ]
+ },
+ "papers_307": {
+  "arxiv": "2605.05636",
+  "checked": "2026-12-07",
+  "code": "https://github.com/yxuhan/OpenDelight",
+  "project": "https://yxuhan.github.io/OpenDelight/index.html",
+  "title": "Learning a Delighting Prior for Facial Appearance Capture in the Wild",
+  "urls": [
+   "https://github.com/yxuhan/OpenDelight",
+   "https://yxuhan.github.io/OpenDelight/index.html"
+  ]
+ },
+ "papers_320": {
+  "arxiv": "2605.00658",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://houyuanchen111.github.io/UniVidX.github.io/",
+  "title": "UniVidX: A Unified Multimodal Framework for Versatile Video Generation via Diffusion Priors",
+  "urls": [
+   "https://houyuanchen111.github.io/UniVidX.github.io/"
+  ]
+ },
+ "papers_352": {
+  "arxiv": "2605.28272",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://robinwitch.github.io/EchoAvatar-Page",
+  "title": "EchoAvatar: Real-time Generative Avatar Animation from Audio Streams",
+  "urls": [
+   "https://robinwitch.github.io/EchoAvatar-Page"
+  ]
+ },
+ "papers_381": {
+  "arxiv": "2602.05676",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://inbar-2344.github.io/ShapeUp-page/",
+  "title": "ShapeUP: Scalable Image-Conditioned 3D Editing",
+  "urls": [
+   "https://inbar-2344.github.io/ShapeUp-page/"
+  ]
+ },
+ "papers_393": {
+  "arxiv": "2511.04025",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Shellular Metamaterial Design via Compact Electric Potential Parametrization",
+  "urls": []
+ },
+ "papers_395": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A LoD of Gaussians: Out-of-Core Training and Rendering for Seamless Ultra-Large Scene Reconstruction",
+  "urls": []
+ },
+ "papers_470": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SHARP-GS: Scalable High-fidelity Accelerated Rendering Pipeline for Ultra-high Resolution 3D Gaussian Splatting",
+  "urls": []
+ },
+ "papers_551": {
+  "arxiv": "2605.17543",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://koyy001.github.io/Publications/hl-outpaint",
+  "title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+  "urls": [
+   "https://koyy001.github.io/Publications/hl-outpaint"
+  ]
+ },
+ "papers_554": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "MorphSkein: A Shape-Changing Afterimage Display Preserving Pixel Density During Surface-Area Changes Across Troposkein-Based Shapes",
+  "urls": []
+ },
+ "papers_570": {
+  "arxiv": "2605.01536",
+  "checked": "2026-12-07",
+  "code": "https://github.com/MartensCedric/antipodal",
+  "project": null,
+  "title": "The Antipodal Method: Fast, Accurate, and Robust 3D Generalized Winding Numbers",
+  "urls": [
+   "https://github.com/MartensCedric/antipodal"
+  ]
+ },
+ "papers_586": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PQ-Free HD: Priority-Queue-Free Hausdorff Distance for Triangle Meshes on GPU",
+  "urls": []
+ },
+ "papers_596": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FabricTryOn: Taming Image Editing Models for Garment Re-Texturing",
+  "urls": []
+ },
+ "papers_650": {
+  "arxiv": "2601.21716",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://grisoon.github.io/DreamActor-M2/",
+  "title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+  "urls": [
+   "https://grisoon.github.io/DreamActor-M2/"
+  ]
+ },
+ "papers_654": {
+  "arxiv": "2604.00157",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Dual Contouring of Signed Distance Data",
+  "urls": []
+ },
+ "papers_656": {
+  "arxiv": "2605.28763",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cubepart.github.io/",
+  "title": "CubePart: An Open-Vocabulary Part-Controllable 3D Generator",
+  "urls": [
+   "https://cubepart.github.io/"
+  ]
+ },
+ "papers_683": {
+  "arxiv": "2601.16330",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Single-View Holographic Volumetric 3D Printing with Coupled Differentiable Wave-Optical and Photochemical Optimization",
+  "urls": []
+ },
+ "papers_715": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "InvSculpt: Inverse Sculpting Modeling via Controlled 3D Generation and a Vector Displacement Field",
+  "urls": []
+ },
+ "papers_732": {
+  "arxiv": "2602.04349",
+  "checked": "2026-12-07",
+  "code": "https://github.com/BlueDyee/VecSet-Edit/tree/main",
+  "project": null,
+  "title": "VecSet-Edit: Unleashing Pre-trained LRM for Mesh Editing from Single Image",
+  "urls": [
+   "https://github.com/BlueDyee/VecSet-Edit/tree/main"
+  ]
+ },
+ "papers_744": {
+  "arxiv": "2509.00406",
+  "checked": "2026-12-07",
+  "code": "https://github.com/owensgroup/RXMesh",
+  "project": null,
+  "title": "Locality-Aware Automatic Differentiation on the GPU for Mesh-Based Computations",
+  "urls": [
+   "https://github.com/owensgroup/RXMesh"
+  ]
+ },
+ "papers_747": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Fast and Exact Winding Numbers for Triangle Meshes",
+  "urls": []
+ },
+ "papers_753": {
+  "arxiv": "2605.23178",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cornell-vailab.github.io/PeopleComposer/",
+  "title": "Composing People Together: Iterative Pose-Image Generation for Multi-Person Interaction Scenes",
+  "urls": [
+   "https://cornell-vailab.github.io/PeopleComposer/"
+  ]
+ },
+ "papers_760": {
+  "arxiv": "2601.17756",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://szy-young.github.io/mv-s2v",
+  "title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+  "urls": [
+   "https://szy-young.github.io/mv-s2v"
+  ]
+ },
+ "papers_770": {
+  "arxiv": "2604.25936",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SAND: Spatially Adaptive Network Depth for Fast Sampling of Neural Implicit Surfaces",
+  "urls": []
+ },
+ "papers_835": {
+  "arxiv": "2604.23774",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://etaisella.github.io/Prox-E/",
+  "title": "Prox-E: Fine-Grained 3D Shape Editing via Primitive-Based Abstractions",
+  "urls": [
+   "https://etaisella.github.io/Prox-E/"
+  ]
+ },
+ "papers_861": {
+  "arxiv": "2605.03235",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ADS: Random Sampling of Occupancy Functions using Adaptive Delaunay Scaffolding",
+  "urls": []
+ },
+ "papers_877": {
+  "arxiv": "2606.14173",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "HoloPathTracer: Fast and Accurate Wave Path Tracing for Holography",
+  "urls": []
+ },
+ "papers_879": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Boundary-aware Neural Model Reduction for PDEs",
+  "urls": []
+ },
+ "papers_959": {
+  "arxiv": "2508.10201",
+  "checked": "2026-12-07",
+  "code": "https://github.com/yilinliu77/Brepler",
+  "project": "https://yilinliu77.github.io/brepler.github.io",
+  "title": "B-repLer: Language-guided Editing of CAD Models",
+  "urls": [
+   "https://yilinliu77.github.io/brepler.github.io",
+   "https://github.com/yilinliu77/Brepler"
+  ]
+ },
+ "papers_974": {
+  "arxiv": "2606.00454",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Subgrid Marching Tetrahedra",
+  "urls": []
+ },
+ "paperstog_102": {
+  "arxiv": "2601.14766",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PAColorHolo: A Perceptually-Aware Color Management Framework for Holographic Displays",
+  "urls": []
+ },
+ "paperstog_105": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Iris3D: 3D Generation via Synchronized Diffusion Distillation",
+  "urls": []
+ },
+ "paperstog_111": {
+  "arxiv": "2407.19533",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FreeShell: A Context-Free 4D Printing Technique for Fabricating Complex 3D Triangle Mesh Shells",
+  "urls": []
+ },
+ "paperstog_119": {
+  "arxiv": "2504.11435",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Robust Containment Queries over Collections of Trimmed NURBS Surfaces via Generalized Winding Numbers",
+  "urls": []
+ },
+ "paperstog_126": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Emotion Manipulation for Talking-Head Videos via Facial Landmarks",
+  "urls": []
+ },
+ "paperstog_129": {
+  "arxiv": "2504.15259",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Bringing Diversity from Diffusion Models to Semantic-Guided Face Asset Generation",
+  "urls": []
+ },
+ "paperstog_133": {
+  "arxiv": "2506.08350",
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Complex-Valued Holographic Radiance Fields",
+  "urls": []
+ }
+}

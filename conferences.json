@@ -1,0 +1,14 @@
+[
+ {"slug": "siggraph-asia-2026", "name": "SIGGRAPH Asia 2026", "host": "sa2026.conference-schedule.org",
+  "city": "Kuala Lumpur", "tz_hours": 8, "tz": "MYT (UTC+8)",
+  "kesen": "https://www.realtimerendering.com/kesen/siga2026Papers.htm",
+  "paper_prefixes": ["papers_", "tog_", "papersdef_"], "legacy_key": "sa2026-ticked"},
+ {"slug": "siggraph-2026", "name": "SIGGRAPH 2026", "host": "s2026.conference-schedule.org",
+  "city": "Los Angeles", "tz_hours": -7, "tz": "PDT (UTC−7)",
+  "kesen": "https://www.realtimerendering.com/kesen/sig2026.html",
+  "paper_prefixes": ["papers_", "paperstog_"]},
+ {"slug": "siggraph-asia-2025", "name": "SIGGRAPH Asia 2025", "host": "sa2025.conference-schedule.org",
+  "city": "Hong Kong", "tz_hours": 8, "tz": "HKT (UTC+8)",
+  "kesen": "https://www.realtimerendering.com/kesen/siga2025Papers.htm",
+  "paper_prefixes": ["papers_", "tog_"]}
+]

@@ -1,0 +1,3673 @@
+{
+ "papers_1001": {
+  "arxiv": "2605.08916",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-09",
+  "title": "Diffusion Restore: Real-Time Markov Chain Monte Carlo Light Transport",
+  "urls": [],
+  "video": null
+ },
+ "papers_1008": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Hierarchical Structured Latents for Efficient 3D Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1011": {
+  "arxiv": "2605.14526",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-14",
+  "title": "DiffPhD: A Unified Differentiable Solver for Projective Heterogeneous Materials in Elastodynamics with Contact-Rich GPU-Acceleration",
+  "urls": [],
+  "video": null
+ },
+ "papers_1013": {
+  "arxiv": "2609.19872",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://iambrc.github.io/PART-project-page/",
+  "published": "2026-09-17",
+  "title": "PART: Learning 3D Part Assembly and Retrieval with Transformers",
+  "urls": [
+   "https://iambrc.github.io/PART-project-page/"
+  ],
+  "video": null
+ },
+ "papers_1019": {
+  "arxiv": "2605.18467",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://hjzheng.net/projects/InstructAV2AV/",
+  "published": "2026-05-18",
+  "title": "InstructAV2AV: Instruction-Guided Audio-Video Joint Editing",
+  "urls": [
+   "https://hjzheng.net/projects/InstructAV2AV/"
+  ],
+  "video": null
+ },
+ "papers_1022": {
+  "arxiv": "2609.04249",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/shaohua-pan/Encore",
+  "project": null,
+  "published": "2026-08-28",
+  "title": "Encore: Infinite Audio-Video Generation with Adaptive Signal Routing",
+  "urls": [
+   "https://github.com/shaohua-pan/Encore"
+  ],
+  "video": null
+ },
+ "papers_1030": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Steering Diffusion Models via Color-Activating Noise Patches for Controllable Image Synthesis",
+  "urls": [],
+  "video": null
+ },
+ "papers_1031": {
+  "arxiv": "2609.09513",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-08",
+  "title": "AnimalLift: Reconstructing Animatable 3D Animals from a Single Image by Learning Canonical Shape, Texture, and Fur Maps",
+  "urls": [],
+  "video": null
+ },
+ "papers_1045": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Interactive Control of Large-Scale Ecosystem Simulation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1048": {
+  "arxiv": "2607.17097",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://droliven.github.io/HarmoHOI_project",
+  "published": "2026-07-19",
+  "title": "HarmoHOI: Harmonizing Appearance and 3D Motion for Multi-view Hand-Object Interaction Synthesis",
+  "urls": [
+   "https://droliven.github.io/HarmoHOI_project"
+  ],
+  "video": null
+ },
+ "papers_1054": {
+  "arxiv": "2606.04108",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-06-02",
+  "title": "SymTRELLIS: Symmetry-Enforced Voxel Latents for 3D Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1060": {
+  "arxiv": "2608.27073",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://fangchuan.github.io/SpatialCrafter/",
+  "published": "2026-08-27",
+  "title": "SpatialCrafter: Single-Image World Modeling with Generative 3D Proxies",
+  "urls": [
+   "https://fangchuan.github.io/SpatialCrafter/"
+  ],
+  "video": null
+ },
+ "papers_1061": {
+  "arxiv": "2609.11083",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-10",
+  "title": "Learning Realistic Athletic Sprinting Without Demonstrations",
+  "urls": [],
+  "video": null
+ },
+ "papers_1070": {
+  "arxiv": "2611.11210",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://zju3dv.github.io/DynOLAT",
+  "published": "2026-11-08",
+  "title": "DynOLAT: OLAT Video Prediction for Controllable Dynamic Full-Body Relighting",
+  "urls": [
+   "https://zju3dv.github.io/DynOLAT"
+  ],
+  "video": null
+ },
+ "papers_1073": {
+  "arxiv": "2503.19634",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2025-03-25",
+  "title": "Keyframe-Centric State-Space Modeling for Burst Image Super-Resolution",
+  "urls": [],
+  "video": null
+ },
+ "papers_1080": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Plane-based Potential Contact Model for Robot Control on GPU",
+  "urls": [],
+  "video": null
+ },
+ "papers_1081": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Multi-level Quadrature for Projective Dynamics",
+  "urls": [],
+  "video": null
+ },
+ "papers_1083": {
+  "arxiv": "2605.17557",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-17",
+  "title": "Real-Time Neural Hair G-Buffer Anti-Aliasing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1093": {
+  "arxiv": "2603.11421",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-03-12",
+  "title": "ShotVerse: Advancing Cinematic Camera Control for Text-Driven Multi-Shot Video Creation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1094": {
+  "arxiv": "2512.20386",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2025-12-23",
+  "title": "Anisotropic Green Coordinates",
+  "urls": [],
+  "video": null
+ },
+ "papers_1100": {
+  "arxiv": "2609.16017",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://graphics.unizar.es/projects/CascadedNLOS/",
+  "published": "2026-09-03",
+  "title": "Cascaded Non-Line-of-Sight Imaging",
+  "urls": [
+   "https://graphics.unizar.es/projects/CascadedNLOS/"
+  ],
+  "video": null
+ },
+ "papers_1103": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ShaderAgent: Self-Evolving Agentic Procedural Material Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1105": {
+  "arxiv": "2602.18432",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://evonneng.github.io/sarah/",
+  "published": "2026-02-20",
+  "title": "SARAH: Spatially Aware Real-time Agentic Humans",
+  "urls": [
+   "https://evonneng.github.io/sarah/"
+  ],
+  "video": null
+ },
+ "papers_1106": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Grounding Gaussian Splatting Geometry with Stochastic Solids",
+  "urls": [],
+  "video": null
+ },
+ "papers_1114": {
+  "arxiv": "2609.14521",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-13",
+  "title": "CGGT: Curve-Grounded Geometry Transformer for 3D Parametric Curve Reconstruction",
+  "urls": [],
+  "video": null
+ },
+ "papers_1118": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Type-Free Global Intersection Analysis with Linear Displacement Fields",
+  "urls": [],
+  "video": null
+ },
+ "papers_1121": {
+  "arxiv": "2605.23891",
+  "author_match": 0.9,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-22",
+  "title": "Smart-Insertion-V: Photorealistic Video Insertion via a Closed-Loop Feedback Dual-Stream Framework",
+  "urls": [],
+  "video": null
+ },
+ "papers_1142": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "MUSUBI: Musculoskeletal Control Using Torque-Space Exploration with Built-In Muscle Dynamics",
+  "urls": [],
+  "video": null
+ },
+ "papers_1143": {
+  "arxiv": "2609.09821",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://scripter36.github.io/projects/instantmimic/",
+  "published": "2026-09-09",
+  "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds",
+  "urls": [
+   "https://scripter36.github.io/projects/instantmimic/"
+  ],
+  "video": null
+ },
+ "papers_1146": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Automatic Sewing Pattern Layout by Graph-based Two-level Semantic Classification",
+  "urls": [],
+  "video": null
+ },
+ "papers_1149": {
+  "arxiv": "2607.18091",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/microsoft/SciForma",
+  "project": null,
+  "published": "2026-07-20",
+  "title": "SciForma: Structure-Faithful Generation of Scientific Diagrams",
+  "urls": [
+   "https://github.com/microsoft/SciForma"
+  ],
+  "video": null
+ },
+ "papers_1152": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Voronoi Scissors: Approximate Dissection of 2D Shapes with Continuous Optimization",
+  "urls": [],
+  "video": null
+ },
+ "papers_1156": {
+  "arxiv": "2602.01335",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://yuci-gpt.github.io/Beyond-Pixels/",
+  "published": "2026-02-01",
+  "title": "Beyond Pixels: Visual Metaphor Transfer via Schema-Driven Agentic Reasoning",
+  "urls": [
+   "https://yuci-gpt.github.io/Beyond-Pixels/"
+  ],
+  "video": null
+ },
+ "papers_1161": {
+  "arxiv": "2609.13135",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-11",
+  "title": "Recurrent Dynamic Range Extension",
+  "urls": [],
+  "video": null
+ },
+ "papers_1162": {
+  "arxiv": "2609.17521",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://czzzzh.github.io/PhysStream",
+  "published": "2026-09-15",
+  "title": "PhysStream: Streaming Physics-Grounded Video Generation with Structured Scene Memory and Fine-Grained Motion Control",
+  "urls": [
+   "https://czzzzh.github.io/PhysStream"
+  ],
+  "video": null
+ },
+ "papers_1167": {
+  "arxiv": "2610.23237",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://zezeaaa.github.io/X-Splat/",
+  "published": "2026-10-16",
+  "title": "X-Splat: Unified Gaussian Splatting for Joint RGB and X-ray 3D Reconstruction",
+  "urls": [
+   "https://zezeaaa.github.io/X-Splat/"
+  ],
+  "video": null
+ },
+ "papers_1168": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PadFoot: Synthesizing Detailed Foot Motion from Body Motion Capture",
+  "urls": [],
+  "video": null
+ },
+ "papers_1171": {
+  "arxiv": "2609.08497",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-08",
+  "title": "Neural Centroidal Voronoi Tessellations",
+  "urls": [],
+  "video": null
+ },
+ "papers_1174": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Act2Cut: Continuous Multi-Shot Video Narrative Match on Action-Cut",
+  "urls": [],
+  "video": null
+ },
+ "papers_1175": {
+  "arxiv": "2602.18741",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-21",
+  "title": "Spectral Rendering Without a Spectral Renderer: Learned Spectral Codes for RGB Pipelines",
+  "urls": [],
+  "video": null
+ },
+ "papers_1178": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Vibrational Affine Body Dynamics",
+  "urls": [],
+  "video": null
+ },
+ "papers_1181": {
+  "arxiv": "2605.15497",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-15",
+  "title": "AnyAct: Towards Human Reenactment of Character Motion From Video",
+  "urls": [],
+  "video": null
+ },
+ "papers_1208": {
+  "arxiv": "2602.12157",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://texlet-arch.github.io/TexSpot-page",
+  "published": "2026-02-12",
+  "title": "TexSpot: 3D Texture Enhancement with Spatially-uniform Point Latent Representation",
+  "urls": [
+   "https://texlet-arch.github.io/TexSpot-page"
+  ],
+  "video": null
+ },
+ "papers_1214": {
+  "arxiv": "2609.07498",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cosmoh2g.github.io",
+  "published": "2026-09-07",
+  "title": "CosmoH2G: A Hand-to-Gripper Transfer Dataset and Baseline Method for Object Manipulation with Complex Spatial Movements",
+  "urls": [
+   "https://cosmoh2g.github.io"
+  ],
+  "video": null
+ },
+ "papers_1218": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+  "urls": [],
+  "video": null
+ },
+ "papers_1219": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Rotation-Equivariant Neural Jacobian Fields for Generalizable 3D Mesh Deformations",
+  "urls": [],
+  "video": null
+ },
+ "papers_1224": {
+  "arxiv": "2604.13427",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://dddddjent.github.io/UnifiedConditionalFlowMotion-Page/",
+  "published": "2026-04-15",
+  "title": "A Unified Conditional Flow for Motion Generation, Editing, and Intra-Structural Retargeting",
+  "urls": [
+   "https://dddddjent.github.io/UnifiedConditionalFlowMotion-Page/"
+  ],
+  "video": null
+ },
+ "papers_1226": {
+  "arxiv": "2602.18830",
+  "author_match": 0.78,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-21",
+  "title": "Spatial-Temporal State Propagation Autoregressive Model for 4D Object Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1229": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FocalGS: Adaptive Focal 3D Gaussian Splatting for Continuous Zoom Rendering",
+  "urls": [],
+  "video": null
+ },
+ "papers_1234": {
+  "arxiv": "2609.15639",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/Jiahao620/sam3d-part",
+  "project": null,
+  "published": "2026-09-14",
+  "title": "SAM3D-Part: Interactive Part Selection and Generation from 3D Objects",
+  "urls": [
+   "https://github.com/Jiahao620/sam3d-part"
+  ],
+  "video": null
+ },
+ "papers_1236": {
+  "arxiv": "2605.20992",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/hxwork/CHOIR",
+  "project": "https://hxwork.github.io/collections/2026_CHOIR/index.html",
+  "published": "2026-05-20",
+  "title": "Open-CHOIR: Open-World Contact-Aware 4D Hand–Object Interaction Reconstruction",
+  "urls": [
+   "https://github.com/hxwork/CHOIR",
+   "https://hxwork.github.io/collections/2026_CHOIR/index.html"
+  ],
+  "video": null
+ },
+ "papers_1240": {
+  "arxiv": "2608.06722",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/XulongT/CustomDance",
+  "project": null,
+  "published": "2026-08-07",
+  "title": "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control",
+  "urls": [
+   "https://github.com/XulongT/CustomDance"
+  ],
+  "video": null
+ },
+ "papers_1244": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+  "urls": [],
+  "video": null
+ },
+ "papers_1256": {
+  "arxiv": "2605.18102",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://shenwenhao01.github.io/dancehmr/",
+  "published": "2026-05-18",
+  "title": "DanceHMR: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos",
+  "urls": [
+   "https://shenwenhao01.github.io/dancehmr/"
+  ],
+  "video": null
+ },
+ "papers_1259": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "LatentDance: Towards Realistic and Dynamic Character Animation via Identity-Aware Motion Representation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1264": {
+  "arxiv": "2609.20524",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://frank-zy-dou.github.io/projects/S4R/index.html",
+  "published": "2026-09-17",
+  "title": "S4R: Scaling for Rigid-Body Interpenetration Resolution",
+  "urls": [
+   "https://frank-zy-dou.github.io/projects/S4R/index.html"
+  ],
+  "video": null
+ },
+ "papers_1268": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Neural Codec for Skeletal Animation Compression",
+  "urls": [],
+  "video": null
+ },
+ "papers_1276": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Pixel-Light Attention for Neural Many-Light Importance Sampling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1280": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "BubbleGym: A Practical Shape-to-Frequency Model for Acoustic Bubbles",
+  "urls": [],
+  "video": null
+ },
+ "papers_1285": {
+  "arxiv": "2608.20687",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/Fan-Treasure/TopoSurfel",
+  "project": "https://fan-treasure.github.io/TopoSurfel_page/",
+  "published": "2026-08-21",
+  "title": "TopoSurfel: Closing the Loop between Gaussian Surfels and Meshes for Surface Reconstruction",
+  "urls": [
+   "https://github.com/Fan-Treasure/TopoSurfel",
+   "https://fan-treasure.github.io/TopoSurfel_page/"
+  ],
+  "video": null
+ },
+ "papers_1303": {
+  "arxiv": "2510.20820",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://snap-research.github.io/canvascomposer",
+  "published": "2025-10-23",
+  "title": "CanvasComposer: Personalized Group Photo Generation via a Multi-Reference Canvas",
+  "urls": [
+   "https://snap-research.github.io/canvascomposer"
+  ],
+  "video": null
+ },
+ "papers_1311": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Differentiable Rendering for Specular Materials via Projected Specular Manifolds",
+  "urls": [],
+  "video": null
+ },
+ "papers_1315": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Joint Orientation and Weight Optimization for Robust Watertight Reconstruction from Unoriented Points",
+  "urls": [],
+  "video": null
+ },
+ "papers_1319": {
+  "arxiv": "2609.37167",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://haem-k.github.io/nms/",
+  "published": "2026-09-29",
+  "title": "Length-varying Neural Motion Stitching via Cluster Transition Graph",
+  "urls": [
+   "https://haem-k.github.io/nms/"
+  ],
+  "video": null
+ },
+ "papers_1320": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FreeME: Target-Buffer-Free Mobile Extrapolation for Rendered Frames",
+  "urls": [],
+  "video": null
+ },
+ "papers_1325": {
+  "arxiv": "2604.25819",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://mutualforcing.github.io",
+  "published": "2026-04-28",
+  "title": "Mutual Forcing: Dual-Mode Self-Evolution for Fast Autoregressive Audio-Video Character Generation",
+  "urls": [
+   "https://mutualforcing.github.io"
+  ],
+  "video": null
+ },
+ "papers_1329": {
+  "arxiv": "2608.25461",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://chenyuecai.github.io/gloss-page/",
+  "published": "2026-08-26",
+  "title": "GLOSS: Geometric Local Self-Similarity Learning for Faithful Reference-Guided Texture Fill",
+  "urls": [
+   "https://chenyuecai.github.io/gloss-page/"
+  ],
+  "video": null
+ },
+ "papers_1343": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+  "urls": [],
+  "video": null
+ },
+ "papers_1344": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "GPU-Accelerated Reissner--Mindlin Homogenization for Shellular Unit Cells from Implicit Geometry",
+  "urls": [],
+  "video": null
+ },
+ "papers_1345": {
+  "arxiv": "2609.13903",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-12",
+  "title": "SkyAnchor: Updating Metric-Scale Aerial 3D Gaussian Scenes from Unposed Ground-View Sequences",
+  "urls": [],
+  "video": null
+ },
+ "papers_1347": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Flamescapes: Simulating the Wildlandfire Urban Interface",
+  "urls": [],
+  "video": null
+ },
+ "papers_1355": {
+  "arxiv": "2605.09024",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-09",
+  "title": "Relightable Gaussian Splatting for Virtual Production Using Image-Based Illumination",
+  "urls": [],
+  "video": null
+ },
+ "papers_1368": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Real-Time Physics-Based IK for Motion Retargeting with Prop Interactions",
+  "urls": [],
+  "video": null
+ },
+ "papers_1375": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Image-Space Russian Roulette for Monte Carlo Rendering",
+  "urls": [],
+  "video": null
+ },
+ "papers_1377": {
+  "arxiv": "2611.33894",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/alimohammadiamirhossein/selective-image-analogy",
+  "project": "https://selective-image-analogy.github.io/",
+  "published": "2026-11-25",
+  "title": "SIA: Selective Image Analogy",
+  "urls": [
+   "https://selective-image-analogy.github.io/",
+   "https://github.com/alimohammadiamirhossein/selective-image-analogy",
+   "https://huggingface.co/datasets/selective-image-analogy/SIA-Multi-Edit-Analogy"
+  ],
+  "video": null
+ },
+ "papers_1378": {
+  "arxiv": "2605.14703",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://sdr2hdrvideo.github.io",
+  "published": "2026-05-14",
+  "title": "Generating HDR Video from SDR Video",
+  "urls": [
+   "https://sdr2hdrvideo.github.io"
+  ],
+  "video": null
+ },
+ "papers_1380": {
+  "arxiv": "2609.06209",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-05",
+  "title": "RBF Your SDF: Radial Basis Function Interpolation of Signed Distance Fields with Implied Tangent Points",
+  "urls": [],
+  "video": null
+ },
+ "papers_1384": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Point Containment Queries on Trimmed Surfaces via Winding Numbers and Periodicity Lifting",
+  "urls": [],
+  "video": null
+ },
+ "papers_1387": {
+  "arxiv": "2611.07354",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/DreamTechAI/MIKU",
+  "project": null,
+  "published": "2026-11-05",
+  "title": "MIKU: Material Invariance and Knowledge Unification for PBR Generation",
+  "urls": [
+   "https://github.com/DreamTechAI/MIKU"
+  ],
+  "video": null
+ },
+ "papers_1394": {
+  "arxiv": "2610.01914",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/DecomVoxel/DecomVoxel",
+  "project": "https://decomvoxel.github.io/DecomVoxel-Webpage/",
+  "published": "2026-10-01",
+  "title": "DecomVoxel: Harnessing 3D-Native Priors with Guided In-situ Denoising Optimization for Decompositional Scene Reconstruction",
+  "urls": [
+   "https://github.com/DecomVoxel/DecomVoxel",
+   "https://decomvoxel.github.io/DecomVoxel-Webpage/"
+  ],
+  "video": null
+ },
+ "papers_1396": {
+  "arxiv": "2610.26801",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-10-19",
+  "title": "Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1401": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "GeoWeave: Learning Reliable Cross-View Dependencies for Feed-Forward 3D Reconstruction",
+  "urls": [],
+  "video": null
+ },
+ "papers_1403": {
+  "arxiv": "2512.23667",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2025-12-29",
+  "title": "MVID: Feed-Forward Multi-View Intrinsic Image Decomposition",
+  "urls": [],
+  "video": null
+ },
+ "papers_1405": {
+  "arxiv": "2512.16767",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://jasongzy.github.io/Make-It-Poseable/",
+  "published": "2025-12-18",
+  "title": "Make-It-Poseable: Feed-forward Latent Posing Model for 3D Characters",
+  "urls": [
+   "https://jasongzy.github.io/Make-It-Poseable/"
+  ],
+  "video": null
+ },
+ "papers_1407": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Tile-based Frame Extrapolation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1410": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Generative Whimsy Jigsaws",
+  "urls": [],
+  "video": null
+ },
+ "papers_1411": {
+  "arxiv": "2609.06723",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/johannes-weidenfeller/adele",
+  "project": "https://johannes-weidenfeller.github.io/adele",
+  "published": "2026-09-06",
+  "title": "ADELE - Adaptive Delaunay Grids for High-Fidelity Mesh-Native Reconstruction",
+  "urls": [
+   "https://johannes-weidenfeller.github.io/adele",
+   "https://github.com/johannes-weidenfeller/adele"
+  ],
+  "video": null
+ },
+ "papers_1414": {
+  "arxiv": "2607.18798",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/grignarder/UVFaceFusion",
+  "project": null,
+  "published": "2026-07-21",
+  "title": "UVFaceFusion: Fast Multi-view Topologically Consistent Face Reconstruction in the Wild via UV-space Neural Fusion",
+  "urls": [
+   "https://github.com/grignarder/UVFaceFusion"
+  ],
+  "video": null
+ },
+ "papers_1420": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Perceptual Color Experience on Conventional and AR Displays across Color Gamut and Ambient Luminance",
+  "urls": [],
+  "video": null
+ },
+ "papers_1422": {
+  "arxiv": "2609.05415",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://linzhanmou.com/unimate/",
+  "published": "2026-09-04",
+  "title": "UniMate: One Unified Model to Animate Diverse Skeletons",
+  "urls": [
+   "https://linzhanmou.com/unimate/"
+  ],
+  "video": null
+ },
+ "papers_1423": {
+  "arxiv": "2609.28731",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-23",
+  "title": "CuACD: A Fully GPU-Resident Approximate Convex Decomposition",
+  "urls": [],
+  "video": null
+ },
+ "papers_1424": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Gint: A Device-Side Bytecode Interpreter for Portable GPU Kernel Programming",
+  "urls": [],
+  "video": null
+ },
+ "papers_1425": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Video Numerical Continuation for Differentiable Inverse Rendering",
+  "urls": [],
+  "video": null
+ },
+ "papers_1431": {
+  "arxiv": "2611.26511",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://dreamtechai.github.io/Direct3D-V3",
+  "published": "2026-11-19",
+  "title": "Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain",
+  "urls": [
+   "https://dreamtechai.github.io/Direct3D-V3"
+  ],
+  "video": null
+ },
+ "papers_1432": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Implicit velocity projection method for incompressible SPH fluids",
+  "urls": [],
+  "video": null
+ },
+ "papers_1438": {
+  "arxiv": "2605.25659",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-25",
+  "title": "StreamChar: Long-Horizon Streaming Character Audio-Video Generation with Decoupled Orchestration",
+  "urls": [],
+  "video": null
+ },
+ "papers_1445": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Gauge-Equivariant Attention for Rotation-Stable 360° Scene Understanding",
+  "urls": [],
+  "video": null
+ },
+ "papers_1448": {
+  "arxiv": "2609.09834",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-09",
+  "title": "Semi-Implicit Pairwise Descent for Nonlocal Continuum Mechanics",
+  "urls": [],
+  "video": null
+ },
+ "papers_1454": {
+  "arxiv": "2611.02902",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/Tencent/TailorRig",
+  "project": "https://xxxx0601.github.io/trig/",
+  "published": "2026-11-02",
+  "title": "TailorRig: Controllable and Structured Auxiliary Skeleton Generation for Garment-Aware Rigging",
+  "urls": [
+   "https://xxxx0601.github.io/trig/",
+   "https://github.com/Tencent/TailorRig",
+   "https://huggingface.co/datasets/tencent/TailorRig"
+  ],
+  "video": null
+ },
+ "papers_1467": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Divisor Dynamics for Surface Fluid Simulation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1468": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "EditViaComp: Pair-Free 3D Editing via Masked Latent Completion",
+  "urls": [],
+  "video": null
+ },
+ "papers_1471": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "graph2weave: Multi-Layer Weave as Deployable Architecture",
+  "urls": [],
+  "video": null
+ },
+ "papers_1472": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Structure–Color Disentangled Anime Hair Synthesis via Flow Line",
+  "urls": [],
+  "video": null
+ },
+ "papers_1479": {
+  "arxiv": "2609.11265",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://scdzx.github.io/Uncertainty-DMD",
+  "published": "2026-09-10",
+  "title": "Uncertainty DMD: Restoring Diversity in Few-Step Autoregressive Video Distillation",
+  "urls": [
+   "https://scdzx.github.io/Uncertainty-DMD"
+  ],
+  "video": null
+ },
+ "papers_1482": {
+  "arxiv": "2608.29322",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-08-29",
+  "title": "Test-Time Scaling for Video Diffusion Models via Diagnosis-Guided Candidate Recycling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1484": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Many-Videos Browsing: Interactive Visualization of Generated Video Collections",
+  "urls": [],
+  "video": null
+ },
+ "papers_1485": {
+  "arxiv": "2609.00625",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://kenji-tojo.github.io/sa26-line-primitives/",
+  "published": "2026-09-01",
+  "title": "Inverse Rendering for Modeling with Line Primitives",
+  "urls": [
+   "https://kenji-tojo.github.io/sa26-line-primitives/"
+  ],
+  "video": null
+ },
+ "papers_1488": {
+  "arxiv": "2602.14965",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://PAct-project.github.io",
+  "published": "2026-02-16",
+  "title": "PAct: Part-Decomposed Single-View Articulated Object Generation",
+  "urls": [
+   "https://PAct-project.github.io"
+  ],
+  "video": null
+ },
+ "papers_1496": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1497": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Star4D: Real-Time Interactive 4D Scene Generation via Spatiotemporal Autoregressive Modeling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1508": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Log-linear Kernel Cluster Distillation for Lightweight Neural Monte Carlo Denoising",
+  "urls": [],
+  "video": null
+ },
+ "papers_1519": {
+  "arxiv": "2609.08084",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://hf.co/spaces/huawei-bayerlab/marigold-v2-web",
+  "published": "2026-09-08",
+  "title": "Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation",
+  "urls": [
+   "https://hf.co/spaces/huawei-bayerlab/marigold-v2-web"
+  ],
+  "video": null
+ },
+ "papers_1520": {
+  "arxiv": "2609.23161",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-19",
+  "title": "An Eternal Irradiance Camera",
+  "urls": [],
+  "video": null
+ },
+ "papers_1530": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FlowLoops: Robustly Extracting Descriptive Curve Networks from Standard Triangle Meshes",
+  "urls": [],
+  "video": null
+ },
+ "papers_1535": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Domain-Varying 2D Green’s Functions for Cage-based Deformation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1536": {
+  "arxiv": "2608.01771",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://living-lighting.github.io",
+  "published": "2026-08-03",
+  "title": "LiveLight: Real-time Streaming Video Relighting with Interactive Control",
+  "urls": [
+   "https://living-lighting.github.io"
+  ],
+  "video": null
+ },
+ "papers_1537": {
+  "arxiv": "2610.39745",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-10-29",
+  "title": "UniffordInteractor: Reasoning the Unified Affordance for Human and Multi-Object Interaction",
+  "urls": [],
+  "video": null
+ },
+ "papers_1567": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "GarmentHiFi: Hierarchically Modulated Diffusion for Fine-textured 3D Garment Reconstruction",
+  "urls": [],
+  "video": null
+ },
+ "papers_1568": {
+  "arxiv": "2605.24915",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-24",
+  "title": "Snapshot Polarimetric Display Inverse Rendering",
+  "urls": [],
+  "video": null
+ },
+ "papers_1571": {
+  "arxiv": "2608.14403",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://jihun999.github.io/projects/CRAFT/",
+  "published": "2026-08-14",
+  "title": "CRAFT: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets",
+  "urls": [
+   "https://jihun999.github.io/projects/CRAFT/"
+  ],
+  "video": null
+ },
+ "papers_1572": {
+  "arxiv": "2605.16745",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://www.seeles.ai/research/pages/EVA01",
+  "published": "2026-05-16",
+  "title": "EVA01: Unified Native 3D Understanding and Generation via Mixture-of-Transformers",
+  "urls": [
+   "https://www.seeles.ai/research/pages/EVA01"
+  ],
+  "video": null
+ },
+ "papers_1584": {
+  "arxiv": "2605.30338",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://shirleymaxx.github.io/REST3D/",
+  "published": "2026-05-28",
+  "title": "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
+  "urls": [
+   "https://shirleymaxx.github.io/REST3D/"
+  ],
+  "video": null
+ },
+ "papers_1586": {
+  "arxiv": "2602.01756",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-02",
+  "title": "Mind-Brush: Integrating Agentic Cognitive Search and Reasoning into Image Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1597": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A Purely Algebraic Solver for Locally Stiff Linear Systems",
+  "urls": [],
+  "video": null
+ },
+ "papers_1620": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SDF-Avatar: Animating Generative SDF Grids for One-Shot Avatar",
+  "urls": [],
+  "video": null
+ },
+ "papers_1625": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Z++: Temporal, Non-Uniform, and 3D Z Sampling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1626": {
+  "arxiv": "2608.22821",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-08-24",
+  "title": "SiZeUp: Fast 3D Proxy from Aerial Images via Depth Ordinal Loss",
+  "urls": [],
+  "video": null
+ },
+ "papers_1628": {
+  "arxiv": "2610.29257",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://vcc.tech/research/2026/CRAB",
+  "published": "2026-10-21",
+  "title": "CRAB: Cuboid-based Representation for As-built BIM from Point Clouds",
+  "urls": [
+   "https://vcc.tech/research/2026/CRAB"
+  ],
+  "video": null
+ },
+ "papers_1630": {
+  "arxiv": "2611.12077",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-09",
+  "title": "Architectural Textured Proxy Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1649": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "BridgeEdit: Scaling Bridge Models for Precise Image Editing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1652": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Unified Long-Short Flow Maps for Fast Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1654": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "CLOTHO: Canonicalizing IMUs from Loose Inertial Garments for Accurate Human Motion Tracking",
+  "urls": [],
+  "video": null
+ },
+ "papers_1657": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Beyond Kirchhoff–Love: A Volumetric Approach to Thin-Shell Mechanics",
+  "urls": [],
+  "video": null
+ },
+ "papers_1660": {
+  "arxiv": "2610.08188",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-10-06",
+  "title": "PIE-PS: Photometric Stereo from Physical Irradiance Event Streams",
+  "urls": [],
+  "video": null
+ },
+ "papers_1661": {
+  "arxiv": "2609.23442",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-20",
+  "title": "PhysReflect: Geometry and Perception Guided Diffusion for Physically-Plausible Mirror Reflections",
+  "urls": [],
+  "video": null
+ },
+ "papers_1665": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Validity-Assured Regeneration of Parametric Solid Modeling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1667": {
+  "arxiv": "2610.29780",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "http://www.geometrylearning.com/JointLight/",
+  "published": "2026-10-21",
+  "title": "JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling",
+  "urls": [
+   "http://www.geometrylearning.com/JointLight/"
+  ],
+  "video": null
+ },
+ "papers_1674": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Fabricating 3D Shapes by Shrinking-Thread Embroidery",
+  "urls": [],
+  "video": null
+ },
+ "papers_1681": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ImageUnwrap: Single-View Dense UV Parameterization for Controllable Material Editing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1682": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Structure-Aware Gaussian Representation for Interactive Fluid Rendering",
+  "urls": [],
+  "video": null
+ },
+ "papers_1686": {
+  "arxiv": "2605.15369",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-14",
+  "title": "OffsetAxis: UDF Mesh Reconstruction via Offset-Volume Medial Axis Extraction",
+  "urls": [],
+  "video": null
+ },
+ "papers_1694": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient and Robust Seamless Parametrization",
+  "urls": [],
+  "video": null
+ },
+ "papers_1695": {
+  "arxiv": "2605.15305",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-14",
+  "title": "WorldParticle: Unified World Simulation of Lagrangian Particle Dynamics via Transformer",
+  "urls": [],
+  "video": null
+ },
+ "papers_1698": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Hypergraph Rotation Systems: A Unified Framework for Linked Knot Structures",
+  "urls": [],
+  "video": null
+ },
+ "papers_1701": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Asynchronous Multimodal View Synthesis with Probabilistic Temporal Encoding",
+  "urls": [],
+  "video": null
+ },
+ "papers_1710": {
+  "arxiv": "2611.09055",
+  "author_match": 0.9,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-06",
+  "title": "OmniLatent: Unified Latent for 3D Part Modeling",
+  "urls": [],
+  "video": null
+ },
+ "papers_1713": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "AROMA : Augmented Reality Optimized Tone Mapping",
+  "urls": [],
+  "video": null
+ },
+ "papers_1716": {
+  "arxiv": "2610.11792",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-10-08",
+  "title": "AuraLuxMuse: Adaptive Fusion Modeling for Aesthetic Stage Lighting Design with Music and Expert Guidance",
+  "urls": [],
+  "video": null
+ },
+ "papers_1726": {
+  "arxiv": "2605.18010",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://mingrui-zhao.github.io/Functionalization/",
+  "published": "2026-05-18",
+  "title": "Functionalization via Structure Completion and Motion Rectification",
+  "urls": [
+   "https://mingrui-zhao.github.io/Functionalization/"
+  ],
+  "video": null
+ },
+ "papers_1732": {
+  "arxiv": "2512.11199",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cadknitter.github.io/",
+  "published": "2025-12-12",
+  "title": "CADKnitter: Compositional CAD Generation from Text and Geometry Guidance",
+  "urls": [
+   "https://cadknitter.github.io/"
+  ],
+  "video": null
+ },
+ "papers_1743": {
+  "arxiv": "2608.25203",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-08-25",
+  "title": "Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows",
+  "urls": [],
+  "video": null
+ },
+ "papers_1745": {
+  "arxiv": "2611.21334",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-16",
+  "title": "Real-world Polarimetric Environment Map Dataset",
+  "urls": [],
+  "video": null
+ },
+ "papers_1746": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Metric-Aware 3DGS Pruning via Differentiable Parameter Editing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1752": {
+  "arxiv": "2609.19907",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-17",
+  "title": "GS-PI: An Optimization-Decoupled Appearance Decomposition Approach for Generating PBR Gaussian Assets",
+  "urls": [],
+  "video": null
+ },
+ "papers_1758": {
+  "arxiv": "2606.30673",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-06-25",
+  "title": "PolyFlow: Continuous Topology Embedding Flow Matching for Artist-style Mesh Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1772": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Lanczos Advection: Near-Orthogonal Semi-Lagrangian Reconstruction for Fluid Simulation",
+  "urls": [],
+  "video": null
+ },
+ "papers_1775": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Event-Based Shape and Reflectance Acquisition Using the Refresh Line of a Single Off-the-Shelf Display",
+  "urls": [],
+  "video": null
+ },
+ "papers_1777": {
+  "arxiv": "2605.17990",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-18",
+  "title": "Low Latency Gaze Tracking via Latent Optical Sensing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1786": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Designing Animatable Stylized Characters with Multi-Layer 3D Gaussians",
+  "urls": [],
+  "video": null
+ },
+ "papers_1787": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PhotoMaster: Learning Holistic Capture-Time Decisions for Guided Photography Reshooting",
+  "urls": [],
+  "video": null
+ },
+ "papers_1791": {
+  "arxiv": "2608.23090",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://donghaotian123.github.io/Loopy",
+  "published": "2026-08-24",
+  "title": "Loopy: Seamless Video Loop Generation via Anchored Looping Shift of Positional Embedding",
+  "urls": [
+   "https://donghaotian123.github.io/Loopy"
+  ],
+  "video": null
+ },
+ "papers_1793": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Assembly-aware Tiling for Standing Polyominoes",
+  "urls": [],
+  "video": null
+ },
+ "papers_1799": {
+  "arxiv": "2602.10009",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-10",
+  "title": "Discovering High Level Patterns from Simulation Traces",
+  "urls": [],
+  "video": null
+ },
+ "papers_1804": {
+  "arxiv": "2605.27351",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://dennis-jwweng.github.io/pxform/",
+  "published": "2026-05-26",
+  "title": "Feedforward 3D Editing Learns from Semantic-Part Transformation",
+  "urls": [
+   "https://dennis-jwweng.github.io/pxform/"
+  ],
+  "video": null
+ },
+ "papers_1808": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Path-Traced Inverse Rendering with Global Illumination in 3D Gaussian Fields",
+  "urls": [],
+  "video": null
+ },
+ "papers_1811": {
+  "arxiv": "2607.23840",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://kartik-teotia.github.io/STEER/",
+  "published": "2026-07-26",
+  "title": "STEER: Steerable Dyadic Head Avatars",
+  "urls": [
+   "https://kartik-teotia.github.io/STEER/"
+  ],
+  "video": null
+ },
+ "papers_1812": {
+  "arxiv": "2512.11061",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://felixomahony.github.io/vdaworld/",
+  "published": "2025-12-11",
+  "title": "VDAWorld: World Modelling via VLM-Directed Abstraction and Simulation",
+  "urls": [
+   "https://felixomahony.github.io/vdaworld/"
+  ],
+  "video": null
+ },
+ "papers_1820": {
+  "arxiv": "2604.12929",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://aidilayce.github.io/GraG-page/",
+  "published": "2026-04-14",
+  "title": "Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand–Object Interactions",
+  "urls": [
+   "https://aidilayce.github.io/GraG-page/"
+  ],
+  "video": null
+ },
+ "papers_1832": {
+  "arxiv": "2608.20335",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://4danyone.github.io",
+  "published": "2026-08-20",
+  "title": "4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
+  "urls": [
+   "https://4danyone.github.io"
+  ],
+  "video": null
+ },
+ "papers_1844": {
+  "arxiv": "2607.24560",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://egoplay2026.github.io/egoplay",
+  "published": "2026-07-27",
+  "title": "EgoPlay: Event-Triggered Video Editing for Egocentric Streams",
+  "urls": [
+   "https://egoplay2026.github.io/egoplay"
+  ],
+  "video": null
+ },
+ "papers_1851": {
+  "arxiv": "2603.27520",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://tokendial.github.io/",
+  "published": "2026-03-29",
+  "title": "TokenDial: Continuous Attribute Control for Text-to-Video Generation in Visual Dial Space",
+  "urls": [
+   "https://tokendial.github.io/"
+  ],
+  "video": null
+ },
+ "papers_1854": {
+  "arxiv": "2606.23688",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://lift4d.github.io",
+  "published": "2026-06-22",
+  "title": "Lift4D: Harmonizing Single-View 3D Estimation for 4D Reconstruction In-the-Wild",
+  "urls": [
+   "https://lift4d.github.io"
+  ],
+  "video": null
+ },
+ "papers_1856": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos",
+  "urls": [],
+  "video": null
+ },
+ "papers_1874": {
+  "arxiv": "2604.17623",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://honglin-c.github.io/vips/",
+  "published": "2026-04-19",
+  "title": "ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes",
+  "urls": [
+   "https://honglin-c.github.io/vips/"
+  ],
+  "video": null
+ },
+ "papers_1877": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "End-to-End Motion Capture for Arbitrary Skeletons",
+  "urls": [],
+  "video": null
+ },
+ "papers_1878": {
+  "arxiv": "2609.32038",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://horizon-lab.org/controlgs/",
+  "published": "2026-09-25",
+  "title": "ControlGS: Conditioning Neural Gaussians for Downstream-Processing–Aware XR Rendering",
+  "urls": [
+   "https://horizon-lab.org/controlgs/"
+  ],
+  "video": null
+ },
+ "papers_1891": {
+  "arxiv": "2610.01884",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cusuh.github.io/MemComposer",
+  "published": "2026-10-01",
+  "title": "Memory-Guided B-Roll Generation from User Video Collections",
+  "urls": [
+   "https://cusuh.github.io/MemComposer"
+  ],
+  "video": null
+ },
+ "papers_1893": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "TORO Curves: G^2 Interpolating Curve with Maximum Curvature Control",
+  "urls": [],
+  "video": null
+ },
+ "papers_1897": {
+  "arxiv": "2609.06517",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://seokhyeonhong.github.io/projects/kinematic-refinement/",
+  "published": "2026-09-06",
+  "title": "Skinned Motion Retargeting via Artifact-driven Kinematic Prior Refinement",
+  "urls": [
+   "https://seokhyeonhong.github.io/projects/kinematic-refinement/"
+  ],
+  "video": null
+ },
+ "papers_1907": {
+  "arxiv": "2610.09846",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/zhuyifeiabcd1/DynaConTalk",
+  "project": null,
+  "published": "2026-10-07",
+  "title": "DynaConTalk: Wavelet-Constrained Diffusion for Long-Form and Controllable Holistic Co-Speech 3D Motion",
+  "urls": [
+   "https://github.com/zhuyifeiabcd1/DynaConTalk"
+  ],
+  "video": null
+ },
+ "papers_1912": {
+  "arxiv": "2610.32800",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://mchaewon.github.io/CompMVR-project-page/",
+  "published": "2026-10-23",
+  "title": "CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction",
+  "urls": [
+   "https://mchaewon.github.io/CompMVR-project-page/"
+  ],
+  "video": null
+ },
+ "papers_1917": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "RAWVAR: Visual Autoregressive Modeling for Color-Faithful Low-Light RAW Image Restoration",
+  "urls": [],
+  "video": null
+ },
+ "papers_1925": {
+  "arxiv": "2607.21504",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-07-23",
+  "title": "Texture++: Elevating 3D Asset Texture Resolution with a Region-Aware Diffusion Model",
+  "urls": [],
+  "video": null
+ },
+ "papers_1926": {
+  "arxiv": "2604.27918",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://www.heygen.com/research",
+  "published": "2026-04-30",
+  "title": "Generate Your Talking Avatar from Video Reference",
+  "urls": [
+   "https://www.heygen.com/research",
+   "https://www.heygen.com/research/avatar-v-model",
+   "https://gseancdat.github.io/projects/TAVR"
+  ],
+  "video": null
+ },
+ "papers_1927": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "TiCHPolyU: Polygonal Urban Reconstruction via Tight Convex Hull",
+  "urls": [],
+  "video": null
+ },
+ "papers_1930": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Stitch Graphs for Interactive Modeling of Non-Local Knit Topologies",
+  "urls": [],
+  "video": null
+ },
+ "papers_1931": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Wave Casting for Hybrid-Scene Interactive Holography",
+  "urls": [],
+  "video": null
+ },
+ "papers_1932": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SwiftFusion: Towards Motion-Robust and Efficient 4K HDR Fusion",
+  "urls": [],
+  "video": null
+ },
+ "papers_1939": {
+  "arxiv": "2610.40007",
+  "author_match": 0.88,
+  "checked": "2026-12-07",
+  "code": "https://github.com/greenscapes-project/greenscapes",
+  "project": "https://greenscapes-project.github.io/",
+  "published": "2026-10-29",
+  "title": "GreenScapes: Optimized Vegetation Configurations in Cities",
+  "urls": [
+   "https://greenscapes-project.github.io/",
+   "https://github.com/greenscapes-project/greenscapes"
+  ],
+  "video": null
+ },
+ "papers_1946": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient Open-Boundary Poisson Solves",
+  "urls": [],
+  "video": null
+ },
+ "papers_1947": {
+  "arxiv": "2610.00618",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-30",
+  "title": "Dirichlet Splatting: Differentiable Rendering for Wave-Based Inverse Problems",
+  "urls": [],
+  "video": null
+ },
+ "papers_1948": {
+  "arxiv": "2610.28280",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://xccelephant.github.io/paper/gala/",
+  "published": "2026-10-20",
+  "title": "GALA: Geometry-Aware Language Model for Controllable Object Arrangement",
+  "urls": [
+   "https://xccelephant.github.io/paper/gala/"
+  ],
+  "video": null
+ },
+ "papers_1951": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+  "urls": [],
+  "video": null
+ },
+ "papers_1954": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "OmniRecolor: Compositional Multimodal Image Recoloring via Diffusion Flow Composition",
+  "urls": [],
+  "video": null
+ },
+ "papers_1958": {
+  "arxiv": "2609.07414",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/vLAR-group/RelightFormer",
+  "project": null,
+  "published": "2026-09-07",
+  "title": "RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting",
+  "urls": [
+   "https://github.com/vLAR-group/RelightFormer"
+  ],
+  "video": null
+ },
+ "papers_1964": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Instant Random Phase Holography with Parallax and Defocus Cues",
+  "urls": [],
+  "video": null
+ },
+ "papers_1972": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Field Optimization for Scalable and Distortion-Aware Process Planning in Hybrid Additive-Subtractive Manufacturing",
+  "urls": [],
+  "video": null
+ },
+ "papers_1978": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SNAP: 3D Portrait Pose Recommendation via Parametric Flow Matching",
+  "urls": [],
+  "video": null
+ },
+ "papers_1987": {
+  "arxiv": "2606.28568",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-06-26",
+  "title": "KM-Speaker: Keypoint-Based Style Control for High-Quality Speech-Driven 3D Facial Animation and Dialogue Localization",
+  "urls": [],
+  "video": null
+ },
+ "papers_1997": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "CADRec: Reconstructing a CAD Sequence Recursively with Localized Geometric Contexts",
+  "urls": [],
+  "video": null
+ },
+ "papers_2001": {
+  "arxiv": "2604.08547",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cookmaker.cn/gaussianimate/",
+  "published": "2026-04-09",
+  "title": "GaussiAnimate: Rig Animatable Categories with Level of Dynamics",
+  "urls": [
+   "https://cookmaker.cn/gaussianimate/",
+   "https://cookmaker.cn/gaussianimate"
+  ],
+  "video": null
+ },
+ "papers_2003": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "PN-GS: Taming Wide-Parallax Gaussian Splatting via Bi-Level Pose-Gaussian Nested Optimization",
+  "urls": [],
+  "video": null
+ },
+ "papers_2004": {
+  "arxiv": "2602.11693",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://omega-avatar.github.io/OMEGA-Avatar/",
+  "published": "2026-02-12",
+  "title": "OMEGA-Avatar: One-shot Modeling of 360° Gaussian Avatars",
+  "urls": [
+   "https://omega-avatar.github.io/OMEGA-Avatar/"
+  ],
+  "video": null
+ },
+ "papers_2007": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Stealthy Blue Noise",
+  "urls": [],
+  "video": null
+ },
+ "papers_2019": {
+  "arxiv": "2609.23169",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://yiboz2001.github.io/UltraTex",
+  "published": "2026-09-19",
+  "title": "UltraTex: Unleashing 2K Multi-View Diffusion for 3D Texturing",
+  "urls": [
+   "https://yiboz2001.github.io/UltraTex"
+  ],
+  "video": null
+ },
+ "papers_2045": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Metalog Materials",
+  "urls": [],
+  "video": null
+ },
+ "papers_2056": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Neural Field Processing on Surfaces",
+  "urls": [],
+  "video": null
+ },
+ "papers_2059": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Interactive Panoramic World Exploration via Camera Control",
+  "urls": [],
+  "video": null
+ },
+ "papers_2061": {
+  "arxiv": "2512.16924",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://worldcanvas.github.io/",
+  "published": "2025-12-18",
+  "title": "The World is Your Canvas: Painting Promptable Events with Reference Images, Trajectories, and Text",
+  "urls": [
+   "https://worldcanvas.github.io/"
+  ],
+  "video": null
+ },
+ "papers_2064": {
+  "arxiv": "2611.41664",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://dual-camera-multi-ref-sr.github.io/",
+  "published": "2026-11-30",
+  "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
+  "urls": [
+   "https://dual-camera-multi-ref-sr.github.io/"
+  ],
+  "video": null
+ },
+ "papers_2071": {
+  "arxiv": "2606.24225",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://geometry-instructed-video-editing.github.io/give/",
+  "published": "2026-06-23",
+  "title": "Geometry-Instructed Video Editing",
+  "urls": [
+   "https://geometry-instructed-video-editing.github.io/give/"
+  ],
+  "video": null
+ },
+ "papers_2076": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient physically-based retexturing in image-space",
+  "urls": [],
+  "video": null
+ },
+ "papers_2079": {
+  "arxiv": "2611.01823",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-01",
+  "title": "LUMEN: Geometry-Guided Diffusion Model for Spatially-Varying HDR Illumination Estimation",
+  "urls": [],
+  "video": null
+ },
+ "papers_2082": {
+  "arxiv": "2608.21659",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/doudin404/SketchFlow",
+  "project": null,
+  "published": "2026-08-21",
+  "title": "SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space",
+  "urls": [
+   "https://github.com/doudin404/SketchFlow"
+  ],
+  "video": null
+ },
+ "papers_2093": {
+  "arxiv": "2609.13707",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/GongDeshan/Fabric_101_for_Wrinkles",
+  "project": null,
+  "published": "2026-09-12",
+  "title": "Learnable Persistent Wrinkle Formation in Cloth Simulation",
+  "urls": [
+   "https://github.com/GongDeshan/Fabric_101_for_Wrinkles"
+  ],
+  "video": null
+ },
+ "papers_2096": {
+  "arxiv": "2604.13036",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://research.nvidia.com/labs/sil/projects/lyra2/",
+  "published": "2026-04-14",
+  "title": "Lyra 2.0: Explorable Generative 3D Worlds",
+  "urls": [
+   "https://research.nvidia.com/labs/sil/projects/lyra2/"
+  ],
+  "video": null
+ },
+ "papers_2098": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Geometric Antithetic Sampling for Rendering Spatiotemporally Modulated Light",
+  "urls": [],
+  "video": null
+ },
+ "papers_2100": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient Nano-Optical Eye Tracking for Smart Glasses",
+  "urls": [],
+  "video": null
+ },
+ "papers_2101": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Extremum Sum Proximity Potential",
+  "urls": [],
+  "video": null
+ },
+ "papers_2114": {
+  "arxiv": "2610.17474",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-10-12",
+  "title": "HoOPOE: A Holography-Optimized Perceptual ObjectivE function",
+  "urls": [],
+  "video": null
+ },
+ "papers_2119": {
+  "arxiv": "2606.04319",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/pedrovfigueiredo/purelight",
+  "project": null,
+  "published": "2026-06-03",
+  "title": "PureLight: Learning Complex Luminaires with Light Tracing",
+  "urls": [
+   "https://github.com/pedrovfigueiredo/purelight"
+  ],
+  "video": null
+ },
+ "papers_2121": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Cartoon Motion Model",
+  "urls": [],
+  "video": null
+ },
+ "papers_2122": {
+  "arxiv": "2609.29985",
+  "author_match": 0.9,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-24",
+  "title": "OceanXL: Large-scale Underwater 3D Gaussian Splatting via Block Partitioning and Adaptive Pruning",
+  "urls": [],
+  "video": null
+ },
+ "papers_2127": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SDR-ToF: Million Optical Depth Samples per Second Using Software-Defined Radio",
+  "urls": [],
+  "video": null
+ },
+ "papers_2131": {
+  "arxiv": "2610.11653",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/facebookresearch/Tabula-Rasa",
+  "project": null,
+  "published": "2026-10-08",
+  "title": "Tabula Rasa: Monte Carlo estimation of unit-variance noise with controlled spatio-temporal correlation",
+  "urls": [
+   "https://github.com/facebookresearch/Tabula-Rasa"
+  ],
+  "video": null
+ },
+ "papers_2135": {
+  "arxiv": "2606.07508",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://neu-vi.github.io/StreamForce/",
+  "published": "2026-06-05",
+  "title": "Streaming Video Generation with Streaming Force Control",
+  "urls": [
+   "https://neu-vi.github.io/StreamForce/"
+  ],
+  "video": null
+ },
+ "papers_2138": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Machine Learning Operator Lexicon for Partial Differential Equation Solvers on Irregular and Sparse Domains",
+  "urls": [],
+  "video": null
+ },
+ "papers_2140": {
+  "arxiv": "2606.21938",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/Wxyxixixi/Artic-O",
+  "project": null,
+  "published": "2026-06-20",
+  "title": "Artic-O: End-to-End Articulated Object Reconstruction via Latent Geometry Learning",
+  "urls": [
+   "https://github.com/Wxyxixixi/Artic-O"
+  ],
+  "video": null
+ },
+ "papers_2141": {
+  "arxiv": "2605.20460",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "http://sarcastitva.me/publications/hyperbones",
+  "published": "2026-05-19",
+  "title": "HyperBones: Realtime Bone-driven Neural Garment Simulation with Hypernetwork Conditioning",
+  "urls": [
+   "http://sarcastitva.me/publications/hyperbones"
+  ],
+  "video": null
+ },
+ "papers_2148": {
+  "arxiv": "2611.31023",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://wildanysplat.github.io/",
+  "published": "2026-11-23",
+  "title": "WildAnySplat: Feed-Forward 3D Gaussian Splatting in the Wild",
+  "urls": [
+   "https://wildanysplat.github.io/",
+   "https://wildanysplat.github.io/wildanysplat_supp.pdf"
+  ],
+  "video": null
+ },
+ "papers_2155": {
+  "arxiv": "2604.01479",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/zsh523/RecGen3D",
+  "project": null,
+  "published": "2026-04-01",
+  "title": "RecGen3D: Reconstruction-Guided 3D Generation in a Shared Canonical Space",
+  "urls": [
+   "https://github.com/zsh523/RecGen3D"
+  ],
+  "video": null
+ },
+ "papers_2156": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A unified multi-scale method for simulating two-phase immiscible flows",
+  "urls": [],
+  "video": null
+ },
+ "papers_2162": {
+  "arxiv": "2610.24812",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://switchsplat.github.io",
+  "published": "2026-10-17",
+  "title": "SwitchSplat: Learning Discrete Object States from Casually Captured Scenes",
+  "urls": [
+   "https://switchsplat.github.io"
+  ],
+  "video": null
+ },
+ "papers_2180": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Refocusing Any Video: Temporally Consistent Video Refocusing for Dynamic Focal Planes",
+  "urls": [],
+  "video": null
+ },
+ "papers_2181": {
+  "arxiv": "2604.19747",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://yutian10.github.io/AnyRecon/",
+  "published": "2026-04-21",
+  "title": "AnyRecon: Arbitrary-View 3D Reconstruction with Video Diffusion Model",
+  "urls": [
+   "https://yutian10.github.io/AnyRecon/"
+  ],
+  "video": null
+ },
+ "papers_2182": {
+  "arxiv": "2609.10982",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cherry-leki.github.io/projects/ReCHOIR/",
+  "published": "2026-09-10",
+  "title": "ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters",
+  "urls": [
+   "https://cherry-leki.github.io/projects/ReCHOIR/"
+  ],
+  "video": null
+ },
+ "papers_2184": {
+  "arxiv": "2608.03158",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://neu-vi.github.io/SK-HOI",
+  "published": "2026-08-04",
+  "title": "Surface Keypoint Representation for Multi-Object and Articulated Human-Object Interaction Generation",
+  "urls": [
+   "https://neu-vi.github.io/SK-HOI"
+  ],
+  "video": null
+ },
+ "papers_2189": {
+  "arxiv": "2609.04751",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://meshy-dev.github.io/seamflow",
+  "published": "2026-09-04",
+  "title": "SeamFlow: Structure-Aware Flow Matching on Edge Probabilities for Artist-Like UV Unwrapping",
+  "urls": [
+   "https://meshy-dev.github.io/seamflow"
+  ],
+  "video": null
+ },
+ "papers_2209": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Quad-mesh based isogonal nets and computational design",
+  "urls": [],
+  "video": null
+ },
+ "papers_2215": {
+  "arxiv": "2609.19927",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://wanglongzju.github.io/DirtyMoCap-Project-Page",
+  "published": "2026-09-17",
+  "title": "DirtyMoCap: Robust Motion Capture from Unconstrained Markers",
+  "urls": [
+   "https://wanglongzju.github.io/DirtyMoCap-Project-Page"
+  ],
+  "video": null
+ },
+ "papers_2219": {
+  "arxiv": "2512.08564",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/mahmoudnafifi/modular_neural_isp",
+  "project": null,
+  "published": "2025-12-09",
+  "title": "Modular Neural Image Signal Processing",
+  "urls": [
+   "https://github.com/mahmoudnafifi/modular_neural_isp",
+   "https://www.youtube.com/watch?v=ByhQjQSjxVM"
+  ],
+  "video": "https://www.youtube.com/watch?v=ByhQjQSjxVM"
+ },
+ "papers_2227": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "FlowAR-BRep: Interleaved Autoregression and Flow Matching for Single-Stage B-Rep Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_2231": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Learned pi metalens for wide-field-of-view near-infrared imaging",
+  "urls": [],
+  "video": null
+ },
+ "papers_2232": {
+  "arxiv": "2607.29025",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-07-31",
+  "title": "Evaluation-Verification Reward for Consistent Multi-Reference Image Editing",
+  "urls": [],
+  "video": null
+ },
+ "papers_2249": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "3D Teeth Shape Reconstruction from a Single Face Image",
+  "urls": [],
+  "video": null
+ },
+ "papers_2253": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "IndusFuse: Contour-Guided Creative Synthesis for Industrial Design",
+  "urls": [],
+  "video": null
+ },
+ "papers_2256": {
+  "arxiv": "2609.18504",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://inter-mash.github.io/",
+  "published": "2026-09-16",
+  "title": "InterMASH: A Unified Geometric Representation for Grasp Synthesis",
+  "urls": [
+   "https://inter-mash.github.io/"
+  ],
+  "video": null
+ },
+ "papers_2260": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Ortho-arc Curves: Generative Design of Developable Bands and Polygonal Tubes",
+  "urls": [],
+  "video": null
+ },
+ "papers_2272": {
+  "arxiv": "2603.00280",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-27",
+  "title": "Macrofacet Theory for Gaussian Process Statistical Surfaces",
+  "urls": [],
+  "video": null
+ },
+ "papers_2273": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Compact Split-Lohmann Lens via Dual-domain Phase Optimization",
+  "urls": [],
+  "video": null
+ },
+ "papers_2297": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video",
+  "urls": [],
+  "video": null
+ },
+ "papers_2310": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Neural Face Manifolds: A Learned Space for Simulation-Ready Anatomical Face Models",
+  "urls": [],
+  "video": null
+ },
+ "papers_2312": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ABACUS: Adapting Unified Foundation Model for Count Image Understanding and Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_2316": {
+  "arxiv": "2608.30344",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-08-31",
+  "title": "Proximity3D: Shape from Capacitive Proximity on Sensing Manifold",
+  "urls": [],
+  "video": null
+ },
+ "papers_2317": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Procedural Neural Shading of Mesoscale Detail",
+  "urls": [],
+  "video": null
+ },
+ "papers_2327": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Robust Deformation-based 3D Bijective Mapping through Differential Boundary Shape Matching",
+  "urls": [],
+  "video": null
+ },
+ "papers_2331": {
+  "arxiv": "2609.02413",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-02",
+  "title": "WildFab: Multi-Axis 3D Printing from Models in the Wild",
+  "urls": [],
+  "video": null
+ },
+ "papers_2348": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Curvature-Aware Multi-Scale Gaussian Appearance Model for Fabric Flyaways",
+  "urls": [],
+  "video": null
+ },
+ "papers_2360": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Gameleon: Gaussianizing Point Clouds for On-Demand 4D Performance",
+  "urls": [],
+  "video": null
+ },
+ "papers_2361": {
+  "arxiv": "2605.22894",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://zhanglele12138.github.io/SCRIPT/",
+  "published": "2026-05-21",
+  "title": "SCRIPT: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control",
+  "urls": [
+   "https://zhanglele12138.github.io/SCRIPT/"
+  ],
+  "video": null
+ },
+ "papers_2362": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Long-Form Interleaved Visual Story Generation with Context-Curated Unified Models",
+  "urls": [],
+  "video": null
+ },
+ "papers_2364": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Capturing Rich Details of Human Eyes",
+  "urls": [],
+  "video": null
+ },
+ "papers_2366": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Realtime Embodied Social Interaction",
+  "urls": [],
+  "video": null
+ },
+ "papers_2371": {
+  "arxiv": "2606.02436",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://gim-world.github.io/",
+  "published": "2026-06-01",
+  "title": "Geometry-Aware Implicit Memory for Video World Models",
+  "urls": [
+   "https://gim-world.github.io/"
+  ],
+  "video": null
+ },
+ "papers_2373": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "CuCaT: Cut-Structured Camera Trajectory Generation for Dance Music Videos",
+  "urls": [],
+  "video": null
+ },
+ "papers_2380": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Track4D-Calib: Track-Driven Geometric Closure for 4D Camera-Array Calibration",
+  "urls": [],
+  "video": null
+ },
+ "papers_2383": {
+  "arxiv": "2610.30023",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://zju3dv.github.io/realme",
+  "published": "2026-10-21",
+  "title": "RealMe: Immersive Volumetric Video from Minimal Captures",
+  "urls": [
+   "https://zju3dv.github.io/realme"
+  ],
+  "video": null
+ },
+ "papers_2384": {
+  "arxiv": "2606.29924",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://4dqv.mpi-inf.mpg.de/DCGrasp/",
+  "published": "2026-06-29",
+  "title": "DCGrasp: Distance-aware Controllable Grasp Generation",
+  "urls": [
+   "https://4dqv.mpi-inf.mpg.de/DCGrasp/"
+  ],
+  "video": null
+ },
+ "papers_2398": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Regression multi-mipmaps for tessellation-free displacement ray tracing",
+  "urls": [],
+  "video": null
+ },
+ "papers_2400": {
+  "arxiv": "2609.04942",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/thiamine128/PriorEdit3D",
+  "project": null,
+  "published": "2026-09-04",
+  "title": "Learning 3D Editing without Paired Supervision via Generative Prior Distillation",
+  "urls": [
+   "https://github.com/thiamine128/PriorEdit3D"
+  ],
+  "video": null
+ },
+ "papers_2401": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "KeyTalking: Linguistic-Kinematic Keyframe Localization with Prior-Driven Parameter-Efficient Fine-Tuning and Hybrid Inference for Talking Head Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_2410": {
+  "arxiv": "2609.25832",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://czvvd.github.io/PartLLMPage/",
+  "published": "2026-09-22",
+  "title": "PartLLM: A Unified Multimodal Foundation for 3D Part Segmentation",
+  "urls": [
+   "https://czvvd.github.io/PartLLMPage/"
+  ],
+  "video": null
+ },
+ "papers_2416": {
+  "arxiv": "2609.15032",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-14",
+  "title": "Tele360: Real-Time Feed-forward Human Reconstruction from Sparse Unposed Cameras",
+  "urls": [],
+  "video": null
+ },
+ "papers_2451": {
+  "arxiv": "2609.36225",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://zandermajercik.github.io/interactive-obstacle-course-feedback/",
+  "published": "2026-09-28",
+  "title": "Providing Rapid Design Feedback for 3D Obstacle Course Games Using Constrained Solvability Queries",
+  "urls": [
+   "https://zandermajercik.github.io/interactive-obstacle-course-feedback/"
+  ],
+  "video": null
+ },
+ "papers_2457": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "GestureFlow: Streaming Co-Speech Gesture Generation Model",
+  "urls": [],
+  "video": null
+ },
+ "papers_2477": {
+  "arxiv": "2609.10787",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://lvsn.github.io/SheddingLight/",
+  "published": "2026-09-09",
+  "title": "Shedding Light: A Benchmark for Evaluating Lighting Understanding in Generative Image Models",
+  "urls": [
+   "https://lvsn.github.io/SheddingLight/"
+  ],
+  "video": null
+ },
+ "papers_2478": {
+  "arxiv": "2604.23692",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/xg-chu/Fallingwater",
+  "project": null,
+  "published": "2026-04-26",
+  "title": "Personalizing Causal Audio-Driven Facial Motion via Dynamic Multi-modal Retrieval",
+  "urls": [
+   "https://github.com/xg-chu/Fallingwater"
+  ],
+  "video": null
+ },
+ "papers_2479": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "CSG Sweeps: Feature-aware sweep surfacing of deformable CSGs",
+  "urls": [],
+  "video": null
+ },
+ "papers_2500": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Unifying Physics-Based Humanoid Interaction with Context-conditioned Interaction Prior",
+  "urls": [],
+  "video": null
+ },
+ "papers_2510": {
+  "arxiv": "2611.21867",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-16",
+  "title": "FaceRiff: Data-Efficient Unified Text-to-3D Face Asset Synthesis via Geometric Conditioning",
+  "urls": [],
+  "video": null
+ },
+ "papers_2512": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "LieOptics: A Ray-Free Framework for Optical Modeling and Analysis",
+  "urls": [],
+  "video": null
+ },
+ "papers_2513": {
+  "arxiv": "2611.35307",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://illusive-chase.github.io/MeRM-Homepage",
+  "published": "2026-11-25",
+  "title": "MeRM: Large Mesh Reconstruction Model via Neural Geometry Tokens",
+  "urls": [
+   "https://illusive-chase.github.io/MeRM-Homepage"
+  ],
+  "video": null
+ },
+ "papers_2521": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Learning to Generate Text-guided 3D Canine-Object Interactions via Video Diffusion Priors",
+  "urls": [],
+  "video": null
+ },
+ "papers_2526": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Neural Surrogate-Driven Inverse Design of Nonlinear Heterogeneous Metamaterials",
+  "urls": [],
+  "video": null
+ },
+ "papers_2550": {
+  "arxiv": "2606.08043",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/facebookresearch/omnifacerig",
+  "project": "https://omnifacerig.github.io/",
+  "published": "2026-06-06",
+  "title": "OmniFaceRig: Fully Automatic Inner-Mouth-Aware Face Rigging Across Diverse 3D Character Topologies",
+  "urls": [
+   "https://omnifacerig.github.io/",
+   "https://github.com/facebookresearch/omnifacerig"
+  ],
+  "video": null
+ },
+ "papers_2551": {
+  "arxiv": "2611.24941",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://ultratex.vercel.app/",
+  "published": "2026-11-18",
+  "title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+  "urls": [
+   "https://ultratex.vercel.app/"
+  ],
+  "video": null
+ },
+ "papers_2609": {
+  "arxiv": "2610.17776",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://tempfit-project.github.io/",
+  "published": "2026-10-13",
+  "title": "TempFit: Panoptic Symbol Spotting via Template Fitting",
+  "urls": [
+   "https://tempfit-project.github.io/"
+  ],
+  "video": null
+ },
+ "papers_2616": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "OctaOctree Neural Radiosity for Real-time Glossy Material Rendering in Static Scenes",
+  "urls": [],
+  "video": null
+ },
+ "papers_2617": {
+  "arxiv": "2605.17916",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://jjrcn.github.io/PanoWorld-project-home/",
+  "published": "2026-05-18",
+  "title": "PanoWorld: A Generative Spatial World Model for Consistent Whole-House Panorama Synthesis",
+  "urls": [
+   "https://jjrcn.github.io/PanoWorld-project-home/"
+  ],
+  "video": null
+ },
+ "papers_2622": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation",
+  "urls": [],
+  "video": null
+ },
+ "papers_2627": {
+  "arxiv": "2610.40972",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://xinmuwang.github.io/TalkFlow/",
+  "published": "2026-10-29",
+  "title": "TalkFlow: Structured Latent Flow Matching for Speech Driven Holistic Motion Generation",
+  "urls": [
+   "https://xinmuwang.github.io/TalkFlow/"
+  ],
+  "video": null
+ },
+ "papers_2642": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "RigIt: Precise Interactive Articulation of Objects in Images",
+  "urls": [],
+  "video": null
+ },
+ "papers_2643": {
+  "arxiv": "2605.15055",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-05-14",
+  "title": "DiffusionOPD: A Unified Perspective of On-Policy Distillation in Diffusion Models",
+  "urls": [],
+  "video": null
+ },
+ "papers_2652": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "HiTexBank: High-Resolution Texturing with Sparse 3D Spatial Banks",
+  "urls": [],
+  "video": null
+ },
+ "papers_2656": {
+  "arxiv": "2608.02437",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/zju3dv/InfiniSplat",
+  "project": "https://zju3dv.github.io/InfiniSplat",
+  "published": "2026-08-03",
+  "title": "InfiniSplat: Implicit Gaussian Decoding for Large-Baseline Monocular View Synthesis",
+  "urls": [
+   "https://zju3dv.github.io/InfiniSplat",
+   "https://github.com/zju3dv/InfiniSplat"
+  ],
+  "video": null
+ },
+ "papers_2657": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "IntentGaze: Task-Aligned Gaze Correction for Stable and Responsive Gaze Interaction in XR",
+  "urls": [],
+  "video": null
+ },
+ "papers_2660": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Controllable Virtual Try-On via Video Generative Models",
+  "urls": [],
+  "video": null
+ },
+ "papers_2668": {
+  "arxiv": "2611.37898",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://cecret3350.github.io/AnyStitch/",
+  "published": "2026-11-27",
+  "title": "AnyStitch: Generative Large Parallax Image Stitching",
+  "urls": [
+   "https://cecret3350.github.io/AnyStitch/"
+  ],
+  "video": null
+ },
+ "papers_2673": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "X-CAMReg: Cross-Pose Camera-Group Registration for Multi-Pose Object Reconstruction",
+  "urls": [],
+  "video": null
+ },
+ "papers_2676": {
+  "arxiv": "2603.16844",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://city-super.github.io/M3/",
+  "published": "2026-03-17",
+  "title": "M$^3$: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM",
+  "urls": [
+   "https://city-super.github.io/M3/"
+  ],
+  "video": null
+ },
+ "papers_2717": {
+  "arxiv": "2609.11430",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://patrick-attimont.com/projects/gaussian-light-transport/",
+  "published": "2026-09-10",
+  "title": "Gaussian Light Transport",
+  "urls": [
+   "https://patrick-attimont.com/projects/gaussian-light-transport/"
+  ],
+  "video": null
+ },
+ "papers_2723": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "The Hyper-Observer: A Framework for Color Observer Classification",
+  "urls": [],
+  "video": null
+ },
+ "papers_2745": {
+  "arxiv": "2611.17733",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-11-13",
+  "title": "HarmonyText: Harmonious Scene Text Editing via Reverse-to-Refined Pair Synthesis and Region-Decoupled Frequency Learning",
+  "urls": [],
+  "video": null
+ },
+ "papers_2752": {
+  "arxiv": "2609.09828",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-09",
+  "title": "RealSimLoop: Online Real-to-Sim Adaptation via Differentiable Reduced-Order Simulation with Vision Feedback",
+  "urls": [],
+  "video": null
+ },
+ "papers_2758": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ArtiAtlas: A Holistic Ecosystem for Diverse 3D Articulation Modeling",
+  "urls": [],
+  "video": null
+ },
+ "papers_2796": {
+  "arxiv": "2608.14783",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://expmaster.github.io/megaparts_webpage",
+  "published": "2026-08-14",
+  "title": "MegaParts: Scaling Part-Aware 3D Object Generation to 300 Parts via Token-Efficient Autoregressive Modeling",
+  "urls": [
+   "https://expmaster.github.io/megaparts_webpage"
+  ],
+  "video": null
+ },
+ "papers_2802": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "High-fidelity Multi-view Hair Reconstruction via Spherical Orientation Distribution Functions",
+  "urls": [],
+  "video": null
+ },
+ "papers_2808": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Tight Quad-Dominant Tri-Quad Cage Construction for 3D Shapes",
+  "urls": [],
+  "video": null
+ },
+ "papers_2819": {
+  "arxiv": "2609.24025",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-09-21",
+  "title": "Synthesizing Reactive Character Behaviors for Continuous Games via Programmatic Policy Search",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_101": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "An Extended Full GKS Formulation for High-Efficiency and Low-Memory Two-Phase Flow Simulation",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_102": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Kinetic Predicted-Moment Flux Reconstruction for High-Order High-Performance Fluid Simulation",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_103": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Fast Cutting of Cage Based Deformation with Walk on Spheres",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_104": {
+  "arxiv": "2604.27375",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/OpenVeraTeam/VeraRetouch",
+  "project": null,
+  "published": "2026-04-30",
+  "title": "VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching",
+  "urls": [
+   "https://github.com/OpenVeraTeam/VeraRetouch"
+  ],
+  "video": null
+ },
+ "papersdef_105": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Multi-Agent CAD Code Generation",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_106": {
+  "arxiv": "2601.22693",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://wujh2001.github.io/PEAR",
+  "published": "2026-01-30",
+  "title": "PEAR: Pixel-aligned Expressive humAn mesh Recovery",
+  "urls": [
+   "https://wujh2001.github.io/PEAR"
+  ],
+  "video": null
+ },
+ "papersdef_107": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A Real-time, Multiscale and Procedural Feather Appearance Model",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_108": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Nonlinear Multigrid for Injective Embedding",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_109": {
+  "arxiv": "2505.21502",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://sypj-98.github.io/grgs/",
+  "published": "2025-05-27",
+  "title": "Generalizable and Relightable Gaussian Splatting for Human Novel View Synthesis",
+  "urls": [
+   "https://sypj-98.github.io/grgs/"
+  ],
+  "video": null
+ },
+ "papersdef_110": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "ProXeek: Seeking and Leveraging Real-World Objects and Environments as Haptic Proxies for Virtual Reality through Multimodal Reasoning",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_111": {
+  "arxiv": "2604.19039",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/OnlyZZZZ/Generative_Texture_Filtering",
+  "project": null,
+  "published": "2026-04-21",
+  "title": "Generative Texture Filtering",
+  "urls": [
+   "https://github.com/OnlyZZZZ/Generative_Texture_Filtering"
+  ],
+  "video": null
+ },
+ "papersdef_112": {
+  "arxiv": "2606.21300",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://scope3d.github.io/",
+  "published": "2026-06-19",
+  "title": "SCOPE: Scale-Consistent One-Pass Estimation of 3D Geometry",
+  "urls": [
+   "https://scope3d.github.io/"
+  ],
+  "video": null
+ },
+ "papersdef_113": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Real-Time Light-Field Path Tracing for 3D Displays via Sparse Spatial-Angular-Temporal Reconstruction",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_114": {
+  "arxiv": "2602.04441",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-04",
+  "title": "SynthVerse: A Large-Scale Diverse Synthetic Dataset for Point Tracking",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_115": {
+  "arxiv": "2602.04439",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-04",
+  "title": "TrajVG: 3D Trajectory-Coupled Visual Geometry Learning",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_116": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "SCom DAG: compact representation of spatial data for real-time rendering",
+  "urls": [],
+  "video": null
+ },
+ "papersdef_117": {
+  "arxiv": "2510.25772",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://libaolu312.github.io/VFXMaster/",
+  "published": "2025-10-29",
+  "title": "VFXMaster: Unlocking Dynamic Visual Effect Generation via In-Context Learning",
+  "urls": [
+   "https://libaolu312.github.io/VFXMaster/"
+  ],
+  "video": null
+ },
+ "papersdef_118": {
+  "arxiv": "2411.14295",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": "https://github.com/shijianjian/DissolveStereo",
+  "project": null,
+  "published": "2024-11-21",
+  "title": "DissolveStereo: Coarse Depth Injection for Zero-Shot Stereo Video Generation",
+  "urls": [
+   "https://github.com/shijianjian/DissolveStereo"
+  ],
+  "video": null
+ },
+ "tog_101": {
+  "arxiv": "2602.08094",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "published": "2026-02-08",
+  "title": "Energy-Controllable Time Integration for Elastodynamic Contact",
+  "urls": [],
+  "video": null
+ },
+ "tog_102": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Efficient Offset Mesh Generation with Preserved Features and Boundaries",
+  "urls": [],
+  "video": null
+ },
+ "tog_103": {
+  "arxiv": "2506.01802",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://vcai.mpi-inf.mpg.de/projects/UMA/",
+  "published": "2025-06-02",
+  "title": "UMA: Ultra-detailed Human Avatars via Multi-level Surface Alignment",
+  "urls": [
+   "https://vcai.mpi-inf.mpg.de/projects/UMA/"
+  ],
+  "video": null
+ },
+ "tog_105": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Grow3D: Hierarchical Next-Scale Octree Prediction for Fast and High-Fidelity 3D Shape Generation",
+  "urls": [],
+  "video": null
+ },
+ "tog_106": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "DMP: Directable Motion Retargeting through Motion Paraphrasing",
+  "urls": [],
+  "video": null
+ },
+ "tog_107": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Loops2Roofs: Diffusion-based 3D Roof Generation using a Loop Representation",
+  "urls": [],
+  "video": null
+ },
+ "tog_108": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Robust Constrained Tetrahedralization with Steiner-point-free Boundaries",
+  "urls": [],
+  "video": null
+ },
+ "tog_109": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A practical partitioner for distributed simulations on sparse dynamic domains using optimal transport",
+  "urls": [],
+  "video": null
+ },
+ "tog_110": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A Precision Controlled Surface-Surface Intersection Algorithm for NURBS",
+  "urls": [],
+  "video": null
+ },
+ "tog_111": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "Spectral Theory of Light Transport Operators",
+  "urls": [],
+  "video": null
+ },
+ "tog_112": {
+  "arxiv": "2406.09733",
+  "author_match": 1.0,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": "https://mangosister.github.io/gsr_site/",
+  "published": "2024-06-14",
+  "title": "Unified Gaussian Primitives for Scene Representation and Rendering",
+  "urls": [
+   "https://mangosister.github.io/gsr_site/"
+  ],
+  "video": null
+ },
+ "tog_113": {
+  "arxiv": null,
+  "checked": "2026-12-07",
+  "code": null,
+  "project": null,
+  "title": "A Neural Frame Streaming Framework with a Simultaneous Prior for End-cloud Collaborative Rendering",
+  "urls": [],
+  "video": null
+ }
+}

@@ -1,0 +1,584 @@
+{
+ "papers_101:code": {
+  "page_title": "GitHub - sssomeone/manifold-knn: [SIGGRAPH 2026] Manifold k-NN: Accelerated k-NN Queries for Manifold Point Clouds · Git",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/sssomeone/manifold-knn"
+ },
+ "papers_1056:project": {
+  "page_title": "Pixal3D — Pixel-Aligned 3D Generation from Images",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ldyang694.github.io/projects/pixal3d/"
+ },
+ "papers_1067:code": {
+  "page_title": "GitHub - yuhengliu02/OmniRoam: [SIGGRAPH 2026] OmniRoam: World Wandering via Long-Horizon Panoramic Video Generation · G",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/yuhengliu02/OmniRoam"
+ },
+ "papers_1071:project": {
+  "page_title": "GR3EN: Generative Relighting for 3D Environments",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://gr3en-relight.github.io/"
+ },
+ "papers_1102:code": {
+  "page_title": "GitHub - Adversarr/NEO: Official implementation of \"Learning Laplacian Eigenspace with Mass-Aware Neural Operators on Po",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/Adversarr/NEO"
+ },
+ "papers_1103:project": {
+  "page_title": "MAOAM — Unified Object & Material Selection with VLMs",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jadenpark0.github.io/project_pages/maoam/"
+ },
+ "papers_1130:code": {
+  "page_title": "GitHub - BehroozZare/fast-permute · GitHub",
+  "score": 0.14,
+  "status": 200,
+  "url": "https://github.com/BehroozZare/fast-permute"
+ },
+ "papers_1135:project": {
+  "page_title": "Audio-Omni: Extending Multi-modal Understanding to Versatile Audio Generation and Editing",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://zeyuet.github.io/Audio-Omni"
+ },
+ "papers_1157:project": {
+  "page_title": "Sketch2Arti | Project Page",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://arlo-yang.github.io/Sketch2Arti"
+ },
+ "papers_1165:project": {
+  "page_title": "MeshFlow: Mesh Generation with Equivariant Flow Matching",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://qiisun.github.io/MeshFlow/"
+ },
+ "papers_1212:code": {
+  "page_title": "GitHub - zhuxing0/Relit-LiVE: [SIGGRAPH 2026] Official code of the paper \"Relit-LiVE: Relight Video by Jointly Learning ",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/zhuxing0/Relit-LiVE"
+ },
+ "papers_1219:code": {
+  "page_title": "GitHub - AMAP-ML/MACE-Dance: [SIGGRAPH 2026] MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/AMAP-ML/MACE-Dance"
+ },
+ "papers_1273:project": {
+  "page_title": "Stylized Text-to-Motion Generation via Hypernetwork-Driven Low-Rank Adaptation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://junhyukjeon.github.io/projects/style-salad/"
+ },
+ "papers_1432:project": {
+  "page_title": "Nicole Feng",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://nzfeng.github.io/research/PointsAsTori"
+ },
+ "papers_148:video": {
+  "page_title": "",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://youtu.be/jBA2tWk6vzU"
+ },
+ "papers_1502:project": {
+  "page_title": "📷+👁️ Policy-based Foveated Imaging and Perception",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://howardxiao.ca/foveated/"
+ },
+ "papers_1504:project": {
+  "page_title": "Canvas-to-Image: Compositional Image Generation with Multimodal Controls",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://snap-research.github.io/canvas-to-image/"
+ },
+ "papers_160:code": {
+  "page_title": "GitHub - Xrvitd/ComboStoc: Code of ComboStoc, the diffusion models and training/sampling code for our paper exploring th",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/Xrvitd/ComboStoc"
+ },
+ "papers_1634:project": {
+  "page_title": "ActCam — Zero-Shot Joint Camera and 3D Motion Control for Video Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://elkhomar.github.io/actcam/"
+ },
+ "papers_164:project": {
+  "page_title": "SATO: Strips as Tokens",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ruixu.me/html/SATO/index.html"
+ },
+ "papers_1664:project": {
+  "page_title": "ReRoPE: Repurposing RoPE for Relative Camera Control",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://sisyphe-lee.github.io/ReRoPE/"
+ },
+ "papers_1711:project": {
+  "page_title": "Scalable GPU Construction of 3D Voronoi and Power Diagrams - Zenseact Research",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://research.zenseact.com/publications/paragram"
+ },
+ "papers_1715:project": {
+  "page_title": "SegviGen: Repurposing 3D Generative Model for Part Segmentation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://fenghora.github.io/SegviGen-Page/"
+ },
+ "papers_1717:project": {
+  "page_title": "Pixel Cube: Diffusion-based Portrait Video Relighting Through Realistic Lighting Reproduction - Yufan Zhang, Yu Ji, Ayo ",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yufanzhang82.github.io/PixelCube/"
+ },
+ "papers_1773:project": {
+  "page_title": "Redirecting…",
+  "score": 0.14,
+  "status": 200,
+  "url": "https://pei-xu.github.io/music"
+ },
+ "papers_185:project": {
+  "page_title": "PatternGSL | Single Image to Simulation-Ready Garment",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://lagrangeli.github.io/PatternGSL/"
+ },
+ "papers_204:project": {
+  "page_title": "HairPort | ACM SIGGRAPH 2026",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://deepmancer.github.io/HairPort/"
+ },
+ "papers_206:project": {
+  "page_title": "MPM Lite: Linear Kernels and Integration without Particles",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://mpmlite.github.io"
+ },
+ "papers_216:project": {
+  "page_title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://dfki-av.github.io/EgoForce"
+ },
+ "papers_218:project": {
+  "page_title": "Redirecting...",
+  "score": 0.17,
+  "status": 200,
+  "url": "https://yihua7.github.io/AniGen-web/"
+ },
+ "papers_283:project": {
+  "page_title": "EAG-PT",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://eag-pt.github.io"
+ },
+ "papers_295:code": {
+  "page_title": "GitHub - AutodeskAILab/DualBrep · GitHub",
+  "score": 0.5,
+  "status": 200,
+  "url": "https://github.com/AutodeskAILab/DualBrep"
+ },
+ "papers_298:code": {
+  "page_title": "GitHub - yindaheng98/ColorAdaptiveGaussianSplatting: (SIGGRAPH 2026) CAGS: Color-Adaptive Gaussian Splatting · GitHub",
+  "score": 0.56,
+  "status": 200,
+  "url": "https://github.com/yindaheng98/ColorAdaptiveGaussianSplatting"
+ },
+ "papers_307:code": {
+  "page_title": "GitHub - yxuhan/OpenDelight: [SIGGRAPH 2026 (Journal Track)] Learning a Delighting Prior for Facial Appearance Capture i",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/yxuhan/OpenDelight"
+ },
+ "papers_307:project": {
+  "page_title": "OpenDelight",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yxuhan.github.io/OpenDelight/index.html"
+ },
+ "papers_310:project": {
+  "page_title": "ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://research.nvidia.com/labs/sil/projects/artifixer/"
+ },
+ "papers_312:project": {
+  "page_title": "JUST-DUB-IT: Video Dubbing via Joint Audio-Visual Diffusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://justdubit.github.io"
+ },
+ "papers_313:project": {
+  "page_title": "Motion4Motion — Motion Transfer Across Subjects at Inference",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://lhchen.top/Motion4Motion"
+ },
+ "papers_320:project": {
+  "page_title": "UniVidX: Omni-directional Video Generation | SIGGRAPH 2026",
+  "score": 0.33,
+  "status": 200,
+  "url": "https://houyuanchen111.github.io/UniVidX.github.io/"
+ },
+ "papers_324:code": {
+  "page_title": "GitHub - WuJH2001/ATGS: [SIGGRAPH(ToG)'2026] ATGS: Anchored Temporal Gaussian Splatting for Long Volumetric Video Repres",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/WuJH2001/ATGS"
+ },
+ "papers_352:project": {
+  "page_title": "EchoAvatar: Real-time Generative Avatar Animation from Audio Streams",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://robinwitch.github.io/EchoAvatar-Page"
+ },
+ "papers_354:project": {
+  "page_title": "MOCHI",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jiyewise.github.io/projects/MOCHI/"
+ },
+ "papers_381:project": {
+  "page_title": "ShapeUP: Scalable Image-Conditioned 3D Editing",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://inbar-2344.github.io/ShapeUp-page/"
+ },
+ "papers_383:project": {
+  "page_title": "On-the-fly Repulsion in the Contextual Space for Rich Diversity in Diffusion Transformers",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://contextual-repulsion.github.io/"
+ },
+ "papers_386:project": {
+  "page_title": "Matérn Noise for Triangulation-Agnostic Flow Matching on Meshes",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://matern-fm.github.io/"
+ },
+ "papers_399:project": {
+  "page_title": "Continuous Control of Editing Models <br/> via Adaptive-Origin Guidance",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://adaor-paper.github.io/"
+ },
+ "papers_416:code": {
+  "page_title": "GitHub - xandergos/terrain-diffusion: [SIGGRAPH 2026] InfiniteDiffusion & Terrain Diffusion: Procedural generation with ",
+  "score": 0.5,
+  "status": 200,
+  "url": "https://github.com/xandergos/terrain-diffusion/"
+ },
+ "papers_416:project": {
+  "page_title": "InfiniteDiffusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://xandergos.github.io/terrain-diffusion/"
+ },
+ "papers_428:project": {
+  "page_title": "SSAlign",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ssalign.github.io/"
+ },
+ "papers_466:project": {
+  "page_title": "UCM",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://humanaigc.github.io/ucm-webpage/"
+ },
+ "papers_482:project": {
+  "page_title": "MultiAct: Text-to-Motion Generation from Composite Text via Tailored Attention Guidance",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://natsala13.github.io/multiact.github.io"
+ },
+ "papers_483:project": {
+  "page_title": "Go-with-the-Track: Video Compositing and Motion Control with Point Tracking",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://eyeline-labs.github.io/Go-with-the-Track/"
+ },
+ "papers_551:project": {
+  "page_title": "HL-OutPaint: Coarse-to-Fine Video Outpainting for High-Resolution Long-Range Videos",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://koyy001.github.io/Publications/hl-outpaint"
+ },
+ "papers_553:project": {
+  "page_title": "Sparse-to-Complete | Project Page",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://gapszju.github.io/S2C-3D"
+ },
+ "papers_570:code": {
+  "page_title": "GitHub - MartensCedric/antipodal · GitHub",
+  "score": 0.12,
+  "status": 200,
+  "url": "https://github.com/MartensCedric/antipodal"
+ },
+ "papers_584:project": {
+  "page_title": "Garment Particles",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://garment-particles.github.io"
+ },
+ "papers_593:project": {
+  "page_title": "Colorful-Noise — Project Page",
+  "score": 0.4,
+  "status": 200,
+  "url": "https://nadavc220.github.io/colorful-noise/"
+ },
+ "papers_631:project": {
+  "page_title": "EasyVFX: Frequency-Driven Decoupling for Resource-Efficient VFX Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://easy-vfx.github.io/"
+ },
+ "papers_640:code": {
+  "page_title": "GitHub - TrickyGo/MoonSplat: Implementation of \"MoonSplat: Monocular Online Gaussian Splatting with Sim(3) Global Optimi",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/TrickyGo/MoonSplat"
+ },
+ "papers_650:project": {
+  "page_title": "DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://grisoon.github.io/DreamActor-M2/"
+ },
+ "papers_656:project": {
+  "page_title": "CubePart: An Open-Vocabulary Part-Controllable 3D Generator",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://cubepart.github.io/"
+ },
+ "papers_658:code": {
+  "page_title": "GitHub - jingsenzhu/BayesianNBV: [SIGGRAPH 2026] Source code for paper \"A Bayesian Approach for Task-Specific Next-Best-",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/jingsenzhu/BayesianNBV"
+ },
+ "papers_678:project": {
+  "page_title": "SharpNet: Enhancing MLPs to Represent Functions with Controlled Non-differentiability",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://sharpnettech.github.io"
+ },
+ "papers_692:project": {
+  "page_title": "Inspiration Seeds: Learning Non-Literal Visual Combinations for Generative Exploration",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://kfirgoldberg.github.io/InspirationSeeds/"
+ },
+ "papers_706:project": {
+  "page_title": "MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://nvlabs.github.io/motionbricks/"
+ },
+ "papers_708:project": {
+  "page_title": "FreeOrbit4D: Training-free Arbitrary Camera Redirection for Monocular Videos via Foreground-Complete 4D Reconstruction",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://freeorbit4d.vision.ischool.illinois.edu/"
+ },
+ "papers_716:project": {
+  "page_title": "Raster2Seq: Polygon Sequence Generation for Floorplan Reconstruction",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://cornell-vailab.github.io/Raster2Seq/"
+ },
+ "papers_732:code": {
+  "page_title": "GitHub - BlueDyee/VecSet-Edit: We propose VecSet-Edit a pipeline that enable effecive mesh asset editing using single im",
+  "score": 0.75,
+  "status": 200,
+  "url": "https://github.com/BlueDyee/VecSet-Edit/tree/main"
+ },
+ "papers_744:code": {
+  "page_title": "GitHub - owensgroup/RXMesh: GPU-accelerated triangle mesh processing · GitHub",
+  "score": 0.33,
+  "status": 200,
+  "url": "https://github.com/owensgroup/RXMesh"
+ },
+ "papers_753:project": {
+  "page_title": "Composing People Together | SIGGRAPH 2026",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://cornell-vailab.github.io/PeopleComposer/"
+ },
+ "papers_760:project": {
+  "page_title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://szy-young.github.io/mv-s2v"
+ },
+ "papers_766:project": {
+  "page_title": "AGILE: Hand-object Interaction Reconstruction from Video via Agentic Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://agile-hoi.github.io"
+ },
+ "papers_795:code": {
+  "page_title": "GitHub - Tencent-Hunyuan/R-DMesh: [SIGGRAPH2026] Official code for SIGGRAPH2026 paper: R-DMesh: Video-Guided 3D Animatio",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/Tencent-Hunyuan/R-DMesh"
+ },
+ "papers_795:project": {
+  "page_title": "R-DMesh: Video-Guided 3D Animation via Rectified Dynamic Mesh Flow",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://r-dmesh.github.io/"
+ },
+ "papers_802:project": {
+  "page_title": "Computer Laboratory – Projects: Streaming of rendered content with adaptive frame rate and resolution",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://www.cl.cam.ac.uk/research/rainbow/projects/adaptive_streaming/"
+ },
+ "papers_813:project": {
+  "page_title": "VidSplat: Gaussian Splatting Reconstruction with Geometry-Guided Video Diffusion Priors",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://tangjm24.github.io/VidSplat"
+ },
+ "papers_835:project": {
+  "page_title": "Prox-E: Fine-Grained 3D Shape Editing via Primitive-Based Abstractions",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://etaisella.github.io/Prox-E/"
+ },
+ "papers_836:project": {
+  "page_title": "LooseRoPE: Content-aware Attention Manipulation for Semantic Harmonization",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://snap-research.github.io/LooseRoPE/"
+ },
+ "papers_839:code": {
+  "page_title": "GitHub - YingruiWoo/CasLayout: CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/YingruiWoo/CasLayout"
+ },
+ "papers_840:project": {
+  "page_title": "SQuadGen: Generating Simple Quad Layouts via Chart Distance Fields",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://youkang-kong.github.io/squadgen/"
+ },
+ "papers_860:project": {
+  "page_title": "DJM: Compact Base Meshes for Displacement Mapping using Triangle Jacobians",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://www.cs.ubc.ca/labs/imager/tr/2026/djm"
+ },
+ "papers_873:project": {
+  "page_title": "Stroke of Surprise: Progressive Semantic Illusions in Vector Sketching",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://stroke-of-surprise.github.io/"
+ },
+ "papers_875:project": {
+  "page_title": "LongE2V",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://cdfan0627.github.io/LongE2V-page/"
+ },
+ "papers_878:project": {
+  "page_title": "Mix3R's Project Page",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jsnln.github.io/mix3r/"
+ },
+ "papers_881:project": {
+  "page_title": "BodyReLux",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://eyeline-labs.github.io/bodyrelux/"
+ },
+ "papers_898:project": {
+  "page_title": "SDFRaster",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ustc3dv.github.io/SDFRaster/"
+ },
+ "papers_932:project": {
+  "page_title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://suzyn.github.io/space_page/"
+ },
+ "papers_950:project": {
+  "page_title": "Ref-DGS: Reflective Dual Gaussian Splatting",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://njfan.github.io/Ref-DGS/"
+ },
+ "papers_955:project": {
+  "page_title": "StudioRecon: 4D Human-Scene Reconstruction from Low-Overlap Captures",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://sisyphm.github.io/studiorecon-page/"
+ },
+ "papers_959:code": {
+  "page_title": "GitHub - yilinliu77/Brepler · GitHub",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://github.com/yilinliu77/Brepler"
+ },
+ "papers_959:project": {
+  "page_title": "B-repLer: Language-guided Editing of CAD Models",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yilinliu77.github.io/brepler.github.io"
+ },
+ "papers_968:project": {
+  "page_title": "STyMo: Fast and Controllable Few-Shot Motion Style Transfer - Jose Luis Ponton, Alexander Winkler, Ladislav Kavan, Yutin",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://joseluisponton.com/stymo-project-page/"
+ },
+ "papers_980:project": {
+  "page_title": "FIT: A Large-Scale Dataset for Fit-Aware Virtual Try-On",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://johannakarras.github.io/FIT"
+ },
+ "papers_996:project": {
+  "page_title": "StyleID: A Perception-Aware Dataset and Metric for Stylization-Agnostic Facial Identity Recognition",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://kwanyun.github.io/StyleID_page/"
+ },
+ "paperstog_118:project": {
+  "page_title": "Resolution Where It Counts",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://rvp-group.github.io/mrhash/"
+ },
+ "paperstog_122:project": {
+  "page_title": "MAROON: A Dataset for the Joint Characterization of Near-Field High-Resolution Radio-Frequency and Optical Depth Imaging",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://vwirth.github.io/maroon"
+ },
+ "paperstog_132:project": {
+  "page_title": "Robust and Efficient Penetration-Free Elastodynamics without Barriers",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://simulation-intelligence.github.io/barrier-free"
+ }
+}

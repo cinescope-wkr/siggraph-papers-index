@@ -1,0 +1,680 @@
+{
+ "papers_1016:code": {
+  "page_title": "GitHub - AutodeskAILab/AutoBrep: Official codebase for the Siggraph Asia 2025 paper AutoBrep: Autoregressive B-Rep Gener",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/AutodeskAILab/AutoBrep"
+ },
+ "papers_1022:project": {
+  "page_title": "Shape-for-Motion: Precise and Consistent Video Editing with 3D Proxy",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://shapeformotion.github.io/"
+ },
+ "papers_1028:project": {
+  "page_title": "GarmageNet: A Multimodal Generative Framework for Sewing Pattern Design and Generic Garment Modeling",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://style3d.github.io/garmagenet/"
+ },
+ "papers_1029:project": {
+  "page_title": "StableMotion: Training Motion Cleanup Models with Unpaired Corrupted Data",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yxmu.foo/stablemotion-page"
+ },
+ "papers_1036:project": {
+  "page_title": "ADD: Physics-Based Motion Imitation with Adversarial Differential Discriminators",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://add-moo.github.io/"
+ },
+ "papers_1047:project": {
+  "page_title": "ASIA: Adaptive 3D Segmentation using Few Image Annotations",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://sairajk.github.io/asia/"
+ },
+ "papers_1094:code": {
+  "page_title": "GitHub - yindaheng98/TrackerSplat: (SIGGRAPH Asia 2025) Pytorch implementation of \"TrackerSplat: Exploiting Point Tracki",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/yindaheng98/TrackerSplat"
+ },
+ "papers_1105:project": {
+  "page_title": "Navigating with Annealing Guidance Scale in Diffusion Space",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://annealing-guidance.github.io/annealing-guidance/"
+ },
+ "papers_1125:project": {
+  "page_title": "Input-Aware Sparse Attention for Real-Time Co-Speech Video Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://beijia11.github.io/IASA"
+ },
+ "papers_1131:code": {
+  "page_title": "GitHub - princeton-vl/BinocMesher: We propose a temporally coherent method for extracting meshes suitable for long-range",
+  "score": 0.75,
+  "status": 200,
+  "url": "https://github.com/princeton-vl/BinocMesher"
+ },
+ "papers_1132:project": {
+  "page_title": "Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://context-as-memory.github.io/"
+ },
+ "papers_1146:project": {
+  "page_title": "Light-SQ",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://johann.wang/Light-SQ/"
+ },
+ "papers_1168:project": {
+  "page_title": "PAD3R: Pose-Aware Dynamic 3D Reconstruction from Casual Videos",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://pad3r.github.io/"
+ },
+ "papers_1174:project": {
+  "page_title": "LVT: Large-Scale Scene Reconstruction via Local View Transformers",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://toobaimt.github.io/lvt/"
+ },
+ "papers_1191:project": {
+  "page_title": "CamCloneMaster",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://camclonemaster.github.io/"
+ },
+ "papers_1200:code": {
+  "page_title": "GitHub - alibaba-damo-academy/Uni3C: Uni3C: Unifying Precisely 3D-Enhanced Camera and Human Motion Controls for Video Ge",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/ewrfcas/Uni3C"
+ },
+ "papers_1207:project": {
+  "page_title": "PartUV: Part-Based UV Unwrapping of 3D Meshes",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://www.zhaoningwang.com/PartUV"
+ },
+ "papers_1208:project": {
+  "page_title": "LARM: An Articulated-Object Reconstruction Model",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://sylviayuan-sy.github.io/larm-site/"
+ },
+ "papers_1209:code": {
+  "page_title": "GitHub - CzzzzH/FreeArt3D: [SIGGRAPH Asia 2025] FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusio",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/CzzzzH/FreeArt3D"
+ },
+ "papers_1209:project": {
+  "page_title": "FreeArt3D: Training-Free Articulated Object Generation using 3D Diffusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://czzzzh.github.io/FreeArt3D"
+ },
+ "papers_1240:project": {
+  "page_title": "Chord: Chain of Rendering Decomposition for PBR Material Estimation from Generated Texture Images",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ubisoft-laforge.github.io/world/chord"
+ },
+ "papers_1250:project": {
+  "page_title": "Automated design of compound lenses with discrete-continuous optimization",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://imaging.cs.cmu.edu/automated_lens_design/"
+ },
+ "papers_1253:code": {
+  "page_title": "GitHub - horizon-research/PowerGS: Optimizing Rendering and Display Power at the same time given a Quality relaxation. ·",
+  "score": 0.62,
+  "status": 200,
+  "url": "https://github.com/horizon-research/PowerGS"
+ },
+ "papers_1260:project": {
+  "page_title": "VCC",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://vcc.tech/research/2025/DroneTex"
+ },
+ "papers_1264:project": {
+  "page_title": "AudioRTA",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jiyewise.github.io/projects/AudioRTA"
+ },
+ "papers_1336:code": {
+  "page_title": "GitHub - tho-kn/CEM-4DGS: Official repository of the \"Clustered Error Correction with Grouped 4D Gaussian Splatting\" (SI",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/tho-kn/cem-4dgs"
+ },
+ "papers_1347:project": {
+  "page_title": "DeMapGS: Simultaneous Mesh Deformation and Surface Attribute Mapping via Gaussian Splatting",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://shuyizhou495.github.io/DeMapGS-project-page/"
+ },
+ "papers_1360:project": {
+  "page_title": "PhySIC: Physically Plausible 3D Human-Scene Interaction and Contact from a Single Image",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yuxuan-xue.com/physic"
+ },
+ "papers_1361:project": {
+  "page_title": "CrossGen: Learning and Generating Cross Fields for Quad Meshing",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://qiujiedong.github.io/publications/CrossGen/"
+ },
+ "papers_1374:project": {
+  "page_title": "GenHMC",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://shawn615.github.io/genhmc/"
+ },
+ "papers_1381:project": {
+  "page_title": "VisualComposer",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://snap-research.github.io/visual-composer/"
+ },
+ "papers_1388:code": {
+  "page_title": "GitHub - octree-nn/neural-visibility: Neural Visibility of Point Sets [SIGGRAPH Asia 2025] · GitHub",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/octree-nn/neural-visibility"
+ },
+ "papers_1405:project": {
+  "page_title": "VideoFrom3D",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://kimgeonung.github.io/VideoFrom3D/"
+ },
+ "papers_1412:project": {
+  "page_title": "OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://omnipart.github.io/"
+ },
+ "papers_1415:project": {
+  "page_title": "(paper page redirect)",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://reality.tf.fau.de/pub/ardelean2025examplebased.html"
+ },
+ "papers_1422:project": {
+  "page_title": "Learning to Refocus",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://learn2refocus.github.io"
+ },
+ "papers_1426:project": {
+  "page_title": "MiGumi: Making Tightly Coupled Integral Joints Millable",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://bardofcodes.github.io/migumi/"
+ },
+ "papers_1445:project": {
+  "page_title": "Generating 360° Video is What You Need For a 3D Scene",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://zhaoyangzh.github.io/projects/worldprompter/"
+ },
+ "papers_1446:project": {
+  "page_title": "ART-DECO",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://qiminchen.github.io/artdeco/"
+ },
+ "papers_1453:project": {
+  "page_title": "EGG-Fusion: Efficient 3D Reconstruction with Geometry-aware Gaussian Surfel On the Fly",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://zju3dv.github.io/eggfusion/"
+ },
+ "papers_1460:project": {
+  "page_title": "Generating the Past, Present and Future from a Motion-Blurred Image",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://blur2vid.github.io"
+ },
+ "papers_1469:project": {
+  "page_title": "Social Agent",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://pku-mocca.github.io/Social-Agent-Page/"
+ },
+ "papers_1483:code": {
+  "page_title": "GitHub - avinashpaliwal/PanoDreamer: [SIGGRAPH Asia 2025] PanoDreamer: Optimization-Based Single Image to 360 3D Scene W",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/avinashpaliwal/PanoDreamer"
+ },
+ "papers_1483:project": {
+  "page_title": "PanoDreamer: Optimization-Based Single Image to 360 3D Scene With Diffusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://people.engr.tamu.edu/nimak/Papers/PanoDreamer"
+ },
+ "papers_1495:project": {
+  "page_title": "AnimaX: Animating the Inanimate in 3D with Joint Video-Pose Diffusion Models",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://anima-x.github.io/"
+ },
+ "papers_1520:code": {
+  "page_title": "GitHub - Dogter521/LSF-Animation: Official repository of Siggraph Asia 2025 paper \"LSF-Animation: Label-Free Speech-Driv",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/Dogter521/LSF-Animation"
+ },
+ "papers_1529:project": {
+  "page_title": "Self-Supervised Motion Fields",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://motionfields.github.io/"
+ },
+ "papers_1537:code": {
+  "page_title": "GitHub - yinlu5942/SAIP: Code for our SIGGRAPH Asia 2025 paper \"Shape-aware Inertial Poser: Motion Tracking for Humans w",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/yinlu5942/SAIP"
+ },
+ "papers_1539:code": {
+  "page_title": "GitHub - qq456cvb/Img2CAD · GitHub",
+  "score": 0.12,
+  "status": 200,
+  "url": "https://github.com/qq456cvb/Img2CAD"
+ },
+ "papers_1545:project": {
+  "page_title": "GS-RoadPatching: Inpainting Gaussians via 3D Searching and Placing for Driving Scenes",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://shanzhaguoo.github.io/GS-RoadPatching/"
+ },
+ "papers_1568:project": {
+  "page_title": "VCC",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://vcc.tech/research/2025/DiffTex"
+ },
+ "papers_1586:project": {
+  "page_title": "HRM^2Avatar: High-Fidelity Real-Time Mobile Avatars from Monocular Phone Scans - Shi, Jia, Liu, Zhang, Zhu, Yang, Ma, Ni",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://acennr-engine.github.io/HRM2Avatar"
+ },
+ "papers_1615:project": {
+  "error": "HTTP Error 404: Not Found",
+  "score": 0,
+  "status": 404,
+  "url": "https://liyaowei-stu.github.io/project/BlobCtrl/"
+ },
+ "papers_1650:project": {
+  "page_title": "Spectral Prefiltering of Neural Fields",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://myaldiz.info/assets/spnf"
+ },
+ "papers_1660:project": {
+  "page_title": "In-2-4D: In-2-4D: Inbetweening from Two Single-View Images to 4D Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://in-2-4d.github.io/"
+ },
+ "papers_1676:project": {
+  "page_title": "Bokeh Diffusion (SIGGRAPH Asia 2025)",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://atfortes.github.io/projects/bokeh-diffusion/"
+ },
+ "papers_1682:project": {
+  "page_title": "4DSloMo: 4D Reconstruction for High Speed Scene with Asynchronous Capture",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://openimaginglab.github.io/4DSloMo/"
+ },
+ "papers_1711:project": {
+  "page_title": "CHARM",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://hyzcluster.github.io/charm/"
+ },
+ "papers_1712:project": {
+  "page_title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://city-super.github.io/anysplat/"
+ },
+ "papers_1719:code": {
+  "page_title": "GitHub - hanquansanren/DvD: [SIGGRAPH Asia 2025] The official implementation of the paper \"DvD: Unleashing a Generative ",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/hanquansanren/DvD"
+ },
+ "papers_1745:project": {
+  "page_title": "Text-driven 3D Animation via Motion Score Distillation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://qiisun.github.io/animus3d_page"
+ },
+ "papers_1753:project": {
+  "page_title": "OmnimatteZero",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://dvirsamuel.github.io/omnimattezero.github.io/"
+ },
+ "papers_1761:project": {
+  "page_title": "UltraZoom: Generating Gigapixel Images from Regular Photos",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://ultra-zoom.github.io/"
+ },
+ "papers_1784:project": {
+  "page_title": "Environment-aware Motion Matching - Jose Luis Ponton, Sheldon Andrews, Carlos Andujar, Nuria Pelechano | Academic Resear",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://upc-virvig.github.io/Environment-aware-Motion-Matching/"
+ },
+ "papers_1790:project": {
+  "page_title": "ArtiLatent: Realistic Articulated 3D Object Generation via Structured Latents.",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://chenhonghua.github.io/MyProjects/ArtiLatent/"
+ },
+ "papers_1793:code": {
+  "page_title": "GitHub - ZYM-PKU/UTDesign: A Unified Framework for Stylized Text Editing and Generation in Graphic Design Images · GitHu",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/ZYM-PKU/UTDesign"
+ },
+ "papers_1794:project": {
+  "page_title": "NSL: Robust Single-shot Structured Light 3D Imaging via Neural Feature Decoding",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://namisntimpot.github.io/NSLweb/"
+ },
+ "papers_1817:project": {
+  "page_title": "StyleSculptor",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://stylesculptor.github.io"
+ },
+ "papers_1827:code": {
+  "page_title": "GitHub - DengKaiCQ/GigaSLAM: GigaSLAM official code implementation · GitHub",
+  "score": 0.38,
+  "status": 200,
+  "url": "https://github.com/DengKaiCQ/GigaSLAM"
+ },
+ "papers_1830:project": {
+  "page_title": "SOF: Sorted Opacity Fields for Fast Unbounded Surface Reconstruction",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://r4dl.github.io/SOF/"
+ },
+ "papers_1834:project": {
+  "page_title": "Moved: MaskedManipulator: Versatile Whole-Body Manipulation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://research.nvidia.com/labs/par/maskedmanipulator/"
+ },
+ "papers_1841:project": {
+  "page_title": "DEGS",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://eyeline-labs.github.io/DEGS/"
+ },
+ "papers_1860:project": {
+  "page_title": "UniGAHA: Audio-Driven Universal Gaussian Head Avatars",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://kartik-teotia.github.io/UniGAHA/"
+ },
+ "papers_1867:project": {
+  "page_title": "Voost",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://nxnai.github.io/Voost/"
+ },
+ "papers_1881:project": {
+  "page_title": "Fuse3D: Generating 3D Assets Controlled by Multi-Image Fusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jinnmnm.github.io/Fuse3d.github.io/"
+ },
+ "papers_1884:video": {
+  "page_title": "",
+  "score": 0.11,
+  "status": 200,
+  "url": "https://youtu.be/_SGNhhNz0fE"
+ },
+ "papers_1890:project": {
+  "page_title": "Shoot-Bounce-3D: Single-Shot Occlusion-Aware 3D from Lidar by Decomposing Two-Bounce Light",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://shoot-bounce-3d.github.io"
+ },
+ "papers_1915:code": {
+  "page_title": "GitHub - mschneider456/worldexplorer: [SIGGRAPH Asia 2025] WorldExplorer: Towards Generating Fully Navigable 3D Scenes ·",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/mschneider456/WorldExplorer"
+ },
+ "papers_1915:project": {
+  "page_title": "WorldExplorer: Towards Generating Fully Navigable 3D Scenes",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://mschneider456.github.io/world-explorer"
+ },
+ "papers_1915:video": {
+  "page_title": "",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://youtu.be/N6NJsNyiv6I"
+ },
+ "papers_1917:project": {
+  "page_title": "MALeR: Improving Compositional Fidelity in Layout-Guided Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://katha-ai.github.io/projects/maler/"
+ },
+ "papers_1923:project": {
+  "page_title": "Learning Human Motion with Temporally Conditional Mamba",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://zquang2202.github.io/TCM"
+ },
+ "papers_1925:project": {
+  "page_title": "Proteus-ID: ID-Consistent and Motion-Coherent Video Customization",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://grenoble-zhang.github.io/Proteus-ID/"
+ },
+ "papers_1961:project": {
+  "page_title": "PractiLight: Practical Light Control Using Foundational Diffusion Models",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://yoterel.github.io/PractiLight-project-page/"
+ },
+ "papers_1975:project": {
+  "page_title": "ARTalk",
+  "score": 1.0,
+  "status": 200,
+  "url": "http://xg-chu.site/project_artalk/"
+ },
+ "papers_1988:project": {
+  "page_title": "NTS: Neural Texture Splatting",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://19reborn.github.io/nts/"
+ },
+ "papers_2007:project": {
+  "page_title": "DreamID | ByteDance Intelligent Creation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://superhero-7.github.io/DreamID/"
+ },
+ "papers_2008:project": {
+  "page_title": "LayerPeeler: Autoregressive Peeling for Layer-wise Image Vectorization",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://layerpeeler.github.io/"
+ },
+ "papers_2057:project": {
+  "page_title": "GenLit: Reformulating Single-Image Relighting as Video Generation",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://genlit.is.tue.mpg.de/"
+ },
+ "papers_2062:project": {
+  "page_title": "Editable Physically-based Reflections in Raytraced Gaussian Radiance Fields",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://repo-sam.inria.fr/nerphys/editable-gaussian-reflections/"
+ },
+ "papers_2073:project": {
+  "page_title": "Assembler: Scalable 3D Part Assembly via Anchor Point Diffusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://assembler3d.github.io"
+ },
+ "papers_2076:project": {
+  "page_title": "Lang3D-XL: Language Embedded 3D Gaussians for Large-scale Scenes",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://tau-vailab.github.io/Lang3D-XL"
+ },
+ "papers_2078:project": {
+  "error": "<urlopen error timed out>",
+  "score": 0,
+  "status": null,
+  "url": "https://graphics.tudelft.nl/SurfaceAware3DFeatures"
+ },
+ "papers_2088:project": {
+  "page_title": "Topology-Aware Optimization of Gaussian Primitives for Human-Centric Volumetric Videos",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://guochch.github.io/TaoGS/"
+ },
+ "papers_2102:code": {
+  "page_title": "GitHub - HiHiAllen/Imaginarium: Official implementation of \"Imaginarium: Vision-guided High-quality 3D Scene Layout Gene",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/HiHiAllen/Imaginarium"
+ },
+ "papers_2108:project": {
+  "page_title": "Training-Free Instance-Aware 3D Scene Reconstruction and Diffusion-Based View Synthesis from Sparse Images",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jiatongxia.github.io/TID3R/"
+ },
+ "papers_2171:code": {
+  "page_title": "GitHub - Vandermode/LAFA: Large-Area Fabrication-Aware Computational Diffractive Optics (SIGGRAPH Asia & TOG 2025) · Git",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/Vandermode/LAFA"
+ },
+ "papers_2203:project": {
+  "page_title": "ComposeMe - Snap Inc.",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://snap-research.github.io/composeme/"
+ },
+ "papers_2207:project": {
+  "page_title": "",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://byteaigc.github.io/X-Actor/"
+ },
+ "papers_2210:project": {
+  "page_title": "Zero-Shot Dynamic Concepts",
+  "score": 0.43,
+  "status": 200,
+  "url": "https://snap-research.github.io/zero-shot-dynamic-concepts/"
+ },
+ "papers_2228:code": {
+  "page_title": "GitHub - Ankbzpx/frame-field · GitHub",
+  "score": 0.11,
+  "status": 200,
+  "url": "https://github.com/Ankbzpx/frame-field"
+ },
+ "papers_2309:project": {
+  "page_title": "Gaussian See, Gaussian Do",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://gsgd-motiontransfer.github.io/"
+ },
+ "papers_2317:project": {
+  "page_title": "AD-GS: Alternating Densification for Sparse-Input 3D Gaussian Splatting",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://gurutvapatle.github.io/publications/2025/ADGS.html"
+ },
+ "papers_2405:project": {
+  "page_title": "NeHaD | SIGGRAPH Asia 2025",
+  "score": 0.14,
+  "status": 200,
+  "url": "https://qin-jingyun.github.io/NeHaD"
+ },
+ "papers_2494:code": {
+  "page_title": "GitHub - xupei0610/basketball: [SIGGRAPH Asia 2025] Learning to Ball: Composing Policies for Long-Horizon Basketball Mov",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/xupei0610/basketball"
+ },
+ "papers_2494:project": {
+  "page_title": "Pei Xu - Learning to Ball: Composing Policies for Long-Horizon Basketball Moves",
+  "score": 1.0,
+  "status": 200,
+  "url": "http://pei-xu.github.io/basketball"
+ },
+ "papers_2494:video": {
+  "page_title": "",
+  "score": 0.0,
+  "status": 200,
+  "url": "https://youtu.be/2RBFIjjmR2I"
+ },
+ "papers_2503:code": {
+  "page_title": "GitHub - GVCLab/FairyGen: [SIGGRAPH Asia 2025] FairyGen: Storied Cartoon Video from a Single Child-Drawn Character · Git",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://github.com/GVCLab/FairyGen"
+ },
+ "papers_2503:project": {
+  "page_title": "FairyGen",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://jayleejia.github.io/FairyGen/"
+ },
+ "papers_2542:project": {
+  "page_title": "DynVFX: Augmenting Real Videos with Dynamic Content",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://dynvfx.github.io"
+ },
+ "tog_105:project": {
+  "page_title": "CHOICE: Coordinated Human-Object Interaction in Cluttered Environments for Pick-and-Place Actions",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://lujintaozju.github.io/publications/CHOICE/"
+ },
+ "tog_113:project": {
+  "page_title": "Magic Fixup",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://magic-fixup.github.io/"
+ },
+ "tog_114:project": {
+  "page_title": "RemixFusion",
+  "score": 1.0,
+  "status": 200,
+  "url": "https://lanlan96.github.io/RemixFusion/"
+ }
+}

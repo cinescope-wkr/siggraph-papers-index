@@ -8,7 +8,7 @@ Each page lists every Technical Papers talk by day and session, with a contents 
 
 Titles, authors, affiliations, sessions, rooms and times come from each conference's official program, and each title links to its official program page. Thumbnails load from the official site; no image is stored here. Abstracts are not included.
 
-Project, code, video and arXiv links come from the arXiv entry whose title matches the program title exactly, taken from the links the authors wrote in that entry. Links that no longer open are left out. Papers without such an entry get search links instead. Ke-Sen Huang's pages, linked from each conference page, collect links by hand and cover papers this lookup misses.
+Project, code, video and arXiv links come from the arXiv entry whose title matches the program title exactly and whose authors agree with the program, taken from the links the authors wrote in that entry. Links that no longer open are left out. Papers without such an entry get a Google Scholar search instead. Ke-Sen Huang's pages, linked from each conference page, collect links by hand and cover papers this lookup misses.
 
 Each conference folder holds `papers.json` and `papers.csv` with the same records. Times are local to the conference.
 

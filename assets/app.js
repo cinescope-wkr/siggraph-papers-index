@@ -68,7 +68,8 @@ function paper(p){
   const img = p.image ? `<img class="th" loading="lazy" alt="" src="${esc(p.image)}">` : '';
   const L = [p.project && `<a href="${esc(p.project)}">Project</a>`, p.code && `<a href="${esc(p.code)}">Code</a>`,
              p.video && `<a href="${esc(p.video)}">Video</a>`, p.arxiv && `<a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv</a>`].filter(Boolean);
-  const ex = L.length ? L.join('') : `<a href="https://arxiv.org/search/?query=${q}&amp;searchtype=title">Search arXiv</a><a href="https://scholar.google.com/scholar?q=${q}">Scholar</a>`;
+  // No arXiv entry with this exact title was found, so an arXiv search would mostly come back empty.
+  const ex = L.length ? L.join('') : `<a href="https://scholar.google.com/scholar?q=${q}">Search Scholar</a>`;
   return `<article class="p" id="${esc(p.id)}" data-id="${esc(p.id)}" data-kw="${esc(p.kw.join('|'))}" data-s="${esc(s)}">` +
     `<label class="pt"><input type="checkbox" aria-label="Tick: ${esc(p.title)}">${esc(p.time)}</label>${img}` +
     `<div><div class="ti"><a href="${esc(p.url)}">${esc(p.title)}</a></div><div class="au">${au}</div>` +

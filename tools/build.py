@@ -32,7 +32,8 @@ KINDS = ("arxiv", "project", "code", "video")
 
 
 def load_links(slug):
-    """arXiv lookups, minus links found dead (404/410), then hand corrections on top."""
+    """arXiv lookups whose authors agree (tools/verify_arxiv.py), minus links found dead
+    (404/410), then hand corrections on top."""
     links = {}
     auto = os.path.join(ROOT, "links", f"{slug}.arxiv.json")
     check = os.path.join(ROOT, "links", f"{slug}.check.json")
@@ -41,7 +42,7 @@ def load_links(slug):
         dead = {k for k, v in json.load(open(check, encoding="utf-8")).items() if v.get("status") in (404, 410)}
     if os.path.exists(auto):
         for pid, r in json.load(open(auto, encoding="utf-8")).items():
-            if r.get("arxiv"):
+            if r.get("arxiv") and (r.get("author_match") is None or r["author_match"] >= 0.5):
                 links[pid] = {k: (None if f"{pid}:{k}" in dead else r.get(k)) for k in KINDS}
     manual = os.path.join(ROOT, "links", f"{slug}.csv")
     if os.path.exists(manual):
@@ -128,7 +129,7 @@ def page(c, info, confs):
 <footer>
 <h2>About this page</h2>
 <p>Unofficial and not affiliated with ACM SIGGRAPH. Titles, authors, affiliations, sessions, rooms and times are from the <a href="https://{e(c["host"])}/">official program</a>, extracted {e(info["extracted"])}; thumbnails load from it. Abstracts are not included.</p>
-<p>Project, code and arXiv links come from the arXiv entry with exactly the same title, where one exists; other papers get search links.{kesen}</p>
+<p>Project, code, video and arXiv links come from the arXiv entry with exactly the same title and the same authors, where one exists; other papers get a Google Scholar search.{kesen}</p>
 <p>Data: <a href="papers.csv">CSV</a> · <a href="papers.json">JSON</a>. Format after Keenan Crane’s <a href="{KEENAN}">SIGGRAPH 2026 schedule</a>. Report a wrong or missing link as a <a href="{REPO}/issues">GitHub issue</a>.</p>
 </footer>
 </div>

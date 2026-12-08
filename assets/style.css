@@ -105,7 +105,13 @@ footer p{margin:0 0 8px}
 @media (max-width:640px){
 header{padding-top:24px}
 .sh,.p,.x,.img .p,.compact .p,.compact.img .p{grid-template-columns:minmax(0,1fr);gap:4px}
-.th{display:none}
+/* thumbnail stays beside the time and title; authors and links run full width below */
+.img:not(.compact) .p:has(.th){grid-template-columns:minmax(0,1fr) 120px;grid-template-rows:auto 1fr;column-gap:12px;row-gap:0}
+.img:not(.compact) .p:has(.th)>div{display:contents}
+.img:not(.compact) .p:has(.th)>.pt{grid-area:1/1}
+.img:not(.compact) .p:has(.th)>.th{grid-area:1/2/3/3;width:120px;height:63px}
+.img:not(.compact) .p:has(.th) .ti{grid-area:2/1;margin-top:4px}
+.img:not(.compact) .p:has(.th)>div>:not(.ti){grid-column:1/-1}
 .bar{flex-wrap:wrap}
 #q{flex-basis:100%;order:-1}
 #count{margin-left:auto}
